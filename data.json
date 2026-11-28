@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-11-29",
+    "source": "GeekNews",
+    "title": "이 경쟁은 불가피하지 않다",
+    "url": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI가 사람의 작업을 돕던 도구에서 완성된 결과를 내놓는 시스템으로 바뀌면서, 인간이 주도하는 역할이 줄고 통제하지 못할지도 모를 미래를 향한 경쟁이 진행되고 있음대형 AI 연구소들이 추구하는 재귀적 자기 개선은 지능이 더 많은 지능을 만들다가…",
+    "tags": [],
+    "score": 0.61
+  },
+  {
+    "date": "2026-11-29",
+    "source": "PyTorch KR",
+    "title": "shrink-anything: 내 테스트가 통과할 때만 죽은 코드와 안 쓰는 의존성을 지우는 정리 도구",
+    "url": "https://discuss.pytorch.kr/t/shrink-anything/12675",
+    "summary": "핵심 요약 shrink-anything은 아무도 부르지 않는 함수, 아무도 불러오지 않는 파일과 패키지, 어디에서도 참조하지 않는 이미지를 지운 뒤 프로젝트의 테스트 명령을 다시 실행합니다. 테스트가 통과한 삭제만 남기고, 테스트를 깨뜨린 삭제는…",
+    "tags": [
+      "claude-code",
+      "coding-agent",
+      "mcp",
+      "rust"
+    ],
+    "score": 0.59
+  },
+  {
+    "date": "2026-11-29",
+    "source": "GeekNews",
+    "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+    "url": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 현대 암호화 기술의 근간이 되는 수학적 난제도 곧 풀릴 수 있다고 경고함필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 최근…",
+    "tags": [],
+    "score": 0.59
+  },
+  {
     "date": "2026-11-28",
     "source": "GeekNews",
     "title": "모두가 모든 것을 만들고 있다",
@@ -626,37 +658,5 @@
     "summary": "안녕하세요, (한국어가 서툴러 번역 도움을 받아 썼습니다. 어색한 문장이 있어도 너그럽게 봐주세요 ) 한 줄 요약 코딩은 이미 Claude Code나 Codex에 맡기고 계시죠. Overmind는 모델 학습도 코딩 에이전트에게 맡길 수 있게 해 주는…",
     "tags": [],
     "score": 0.54
-  },
-  {
-    "date": "2026-11-09",
-    "source": "GeekNews",
-    "title": "나는 AI로 인한 두뇌 과부하에 이렇게 대처한다",
-    "url": "https://news.hada.io/topic?id=36842&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Claude Code나 Codex의 응답을 기다리며 작업을 늘리다 보면 여러 대화의 맥락을 동시에 붙잡게 됨. 이를 줄이기 위해 작업 순서와 맥락 관리를 우선순위 큐처럼 구성하는 개인 실험을 진행함Git을 작업 기록의 기준으로 삼아 티켓을 코드 옆…",
-    "tags": [],
-    "score": 0.8
-  },
-  {
-    "date": "2026-11-09",
-    "source": "GeekNews",
-    "title": "RAM Altman: PC의 미사용 RAM 용량을 매일 Sam Altman에게 이메일로 보내는 Linux 스크립트",
-    "url": "https://news.hada.io/topic?id=36839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "개발자 Iain Kay가 PC와 노트북의 미사용 RAM을 확인하고 풍자적인 이메일을 생성하는 오픈소스 Bash 스크립트 Ram Altman을 공개함메일 서버는 기본 설정되어 있지 않으며, 실제 발송 여부는 사용자 설정에 달려 있음전체 RAM의…",
-    "tags": [],
-    "score": 0.74
-  },
-  {
-    "date": "2026-11-09",
-    "source": "PyTorch KR",
-    "title": "Thinking Machines Lab, 활성 17B의 2세대 모델 Inkling 2 Small을 Tinker에 먼저 출시 (가중치는 다음 주 공개 예정)",
-    "url": "https://discuss.pytorch.kr/t/thinking-machines-lab-17b-2-inkling-2-small-tinker/12438",
-    "summary": "핵심 요약 Thinking Machines Lab이 Inkling 2 Small 소개 글에서 2세대 첫 모델을 발표했습니다. 총 594B, 활성 17B의 MoE 모델이고 텍스트와 이미지를 입력받으며, 지금은 Tinker에서만…",
-    "tags": [
-      "llm",
-      "multimodal",
-      "open-weights",
-      "moe"
-    ],
-    "score": 0.39
   }
 ]
