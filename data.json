@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-11-30",
+    "source": "GeekNews",
+    "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
+    "url": "https://news.hada.io/topic?id=38091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "\"에이전트를 위한 콘텐츠 엔진\" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능영수증/인보이스/랜딩페이지/소셜 카드를 React 컴포넌트로 한 번 작성하고, 같은 내용과 스타일을 이메일, 웹페이지,…",
+    "tags": [],
+    "score": 0.75
+  },
+  {
+    "date": "2026-11-30",
+    "source": "GeekNews",
+    "title": "Show GN: Lancet – 인덱스 없인 rg 속도, 있으면 항상 최신으로 9~10배 빠른 코드·문서 통합 Rust CLI",
+    "url": "https://news.hada.io/topic?id=38075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI 코딩 에이전트용 코드·문서 검색/읽기/수정 CLI Lancet v0.2.3을 Rust 단일 바이너리로 만들었습니다. (MIT / Apache-2.0)설계 원리는 단순합니다. \"인덱스는 안 열 파일만 거르고, 실제 평가는 풀 스캔과 같은 코드가…",
+    "tags": [],
+    "score": 0.68
+  },
+  {
+    "date": "2026-11-30",
+    "source": "PyTorch KR",
+    "title": "Nari Labs, 에이전트 세션으로 보정한 3비트 이하 양자화 NariQ 공개: Qwen3.8-27B를 10GB로 (feat. llama.cpp)",
+    "url": "https://discuss.pytorch.kr/t/nari-labs-3-nariq-qwen3-8-27b-10gb-feat-llama-cpp/12652",
+    "summary": "핵심 요약 Nari Labs가 Qwen3.8-27B를 가중치당 3.0, 2.5, 2.0비트로 줄인 Qwen3.8-27B-NariQ-GGUF를 공개했습니다. 파일 크기는 10.1GB, 8.4GB, 6.8GB이며, 24GB GPU에서 3비트 파일은 약…",
+    "tags": [
+      "coding-agent",
+      "local-llm",
+      "qwen",
+      "quantization"
+    ],
+    "score": 0.6
+  },
+  {
     "date": "2026-11-29",
     "source": "GeekNews",
     "title": "이 경쟁은 불가피하지 않다",
@@ -631,32 +663,5 @@
       "vla"
     ],
     "score": 0.4
-  },
-  {
-    "date": "2026-11-10",
-    "source": "GeekNews",
-    "title": "raea - AI가 코드로 만든 영상/3D/게임을 GPU에서 렌더링하는 엔진",
-    "url": "https://news.hada.io/topic?id=36917&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "만들고 싶은 것을 말하면 AI 에이전트가 React/TypeScript 코드로 작성하고 GPU로 렌더링영상 및 모션 그래픽은 텍스트, SVG, 애니메이션을 합성해 MP4로 작성3D/게임은 Bevy로 렌더링하며, 입력/물리/사운드를 넣어 실시간으로…",
-    "tags": [],
-    "score": 0.67
-  },
-  {
-    "date": "2026-11-10",
-    "source": "GeekNews",
-    "title": "Muse Ember - Meta의 가장 작고 효율적인 모델",
-    "url": "https://news.hada.io/topic?id=36903&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Meta가 복잡한 추론과 반복적인 도구 호출, 코딩 하위 작업, 라우팅, 정보 추출, 긴 문서 파싱을 위한 모델 Muse Ember를 공개함Artificial Analysis 평가에서 Claude Haiku 5.5의 최고 점수에 근접한 성능을 약…",
-    "tags": [],
-    "score": 0.56
-  },
-  {
-    "date": "2026-11-10",
-    "source": "PyTorch KR",
-    "title": "모델 학습도 이제 코딩 에이전트에게: Claude Code에 맡겼더니 20분 만에 계약서 검토 모델이 배포됐습니다 (정확도 69.5→87.8%, 오픈소스 Overmind)",
-    "url": "https://discuss.pytorch.kr/t/claude-code-20-69-5-87-8-overmind/12451",
-    "summary": "안녕하세요, (한국어가 서툴러 번역 도움을 받아 썼습니다. 어색한 문장이 있어도 너그럽게 봐주세요 ) 한 줄 요약 코딩은 이미 Claude Code나 Codex에 맡기고 계시죠. Overmind는 모델 학습도 코딩 에이전트에게 맡길 수 있게 해 주는…",
-    "tags": [],
-    "score": 0.54
   }
 ]
