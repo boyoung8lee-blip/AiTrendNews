@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-01",
+    "source": "GeekNews",
+    "title": "에이전트 하네스 비쥬얼 가이드",
+    "url": "https://news.hada.io/topic?id=38162&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "에이전트 하네스는 모델이 요청한 도구를 실행하고, 그 결과를 모델에 돌려주며, 작업 기록을 저장하는 실행 환경임. 같은 모델도 하네스에 따라 쓸 수 있는 도구와 작업을 이어가는 방식이 달라짐TinyAgent와 Pi는 공통 기반인 추론/행동/관찰 반복…",
+    "tags": [],
+    "score": 0.62
+  },
+  {
+    "date": "2026-12-01",
+    "source": "GeekNews",
+    "title": "논문 작성은 더 이상 능력의 신호가 아니다",
+    "url": "https://news.hada.io/topic?id=38183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "AI 에이전트로 그럴듯한 논문을 작성하기 쉬워지면서, 논문 작성 자체는 더 이상 높은 능력을 보여주는 신호가 되지 못함Daniel Lemire는 어려운 문제를 연구할 때 그래프, 표, 논의를 갖춘 PDF 논문을 AI 에이전트에 작성시키며, 이틀에 한…",
+    "tags": [],
+    "score": 0.6
+  },
+  {
+    "date": "2026-12-01",
+    "source": "PyTorch KR",
+    "title": "PrismML, FP16 에이전트 코딩 점수의 90%까지 끌어올린 5.93GB 규모의 삼진 모델 Ternary Bonsai 2.5 27B 공개",
+    "url": "https://discuss.pytorch.kr/t/prismml-fp16-90-5-93gb-ternary-bonsai-2-5-27b/12653",
+    "summary": "핵심 요약 PrismML이 Ternary Bonsai 2.5 27B 발표 글에서 에이전트 작업에 맞춰 다시 다듬은 27B 모델을 Apache 2.0으로 공개했습니다. 5.93GB 삼진(ternary) 가중치 형식은 Bonsai 2 27B와 같습니다.…",
+    "tags": [
+      "llm",
+      "agent",
+      "on-device",
+      "quantization"
+    ],
+    "score": 0.52
+  },
+  {
     "date": "2026-11-30",
     "source": "GeekNews",
     "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
@@ -631,37 +663,5 @@
     "summary": "PyTorchKR의 10/26~11/01 주간 AI/ML 논문 모음에서 AgentBaton 논문을 골랐습니다. 긴 에이전트 작업을 고성능 모델이 먼저 하다가, 알맞은 때 한 번 저비용 모델에게 넘기는 방법입니다. 논문은 넘길 때를 고르는 2B…",
     "tags": [],
     "score": 0.64
-  },
-  {
-    "date": "2026-11-11",
-    "source": "GeekNews",
-    "title": "Claude Whiteboards, Claude Sheets, Claude Data - 팀 협업 보드, 스프레드시트, 데이터 분석 도구",
-    "url": "https://news.hada.io/topic?id=36958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Anthropic이 Claude Whiteboards와 Sheets를 베타 출시하고, 기존 Claude Dashboards를 Claude Data로 정식 출시함. 모두 유료 플랜에서 이용할 수 있음Whiteboards는 Claude와 팀원이…",
-    "tags": [],
-    "score": 0.69
-  },
-  {
-    "date": "2026-11-11",
-    "source": "GeekNews",
-    "title": "AlphaProof Code - Signal 암호화 구현을 기계어 수준에서 형식 검증",
-    "url": "https://news.hada.io/topic?id=36944&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Google DeepMind가 인간 전문가와 AI 에이전트를 결합한 AlphaProof Code로 Signal 프로토콜의 실제 코드가 지정된 핵심 보안 속성을 충족함을 수학적으로 증명함Signal 프로토콜의 참조 구현인 libsignal을…",
-    "tags": [],
-    "score": 0.64
-  },
-  {
-    "date": "2026-11-11",
-    "source": "PyTorch KR",
-    "title": "ToyBlocks: AllenAI가 공개한, 블록 조작으로 로봇 학습의 실패 원인을 분석하는 공개 실험 환경",
-    "url": "https://discuss.pytorch.kr/t/toyblocks-allenai/12448",
-    "summary": "핵심 요약 ToyBlocks는 블록 조작 시연을 자동으로 생성하고 모델 학습과 평가를 연결하는 공개 로봇 실험 프레임워크입니다. 계획 모델과 동작 모델을 각각 평가할 수 있어, 로봇 학습 실험에서 실패 원인을 구분하는 데 활용할 수 있습니다. 공개…",
-    "tags": [
-      "opensource",
-      "robotics",
-      "world-model",
-      "vla"
-    ],
-    "score": 0.4
   }
 ]
