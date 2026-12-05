@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-05",
+    "source": "PyTorch KR",
+    "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
+    "url": "https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699",
+    "summary": "핵심 요약 NVIDIA가 AutoFA 소개 블로그에서 평가 실행(Evaluation Run)의 실패 기록을 읽고 실패 원인을 설명하는 오픈소스 도구 AutoFA를 공개했습니다. 현재 버전은 0.1.0이며 연구 미리보기(Research Preview)…",
+    "tags": [
+      "agent",
+      "opensource",
+      "benchmark",
+      "nvidia"
+    ],
+    "score": 0.63
+  },
+  {
+    "date": "2026-12-05",
+    "source": "GeekNews",
+    "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+    "url": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "CleanYourTV는 Android TV와 Google TV의 광고 서비스와 불필요한 기본 앱을 비활성화하고, 가벼운 홈 화면 런처로 교체하는 오픈소스 프로젝트임Claude Code 등 셸 접근이 가능한 코딩 어시스턴트에 프롬프트를 전달하면,…",
+    "tags": [],
+    "score": 0.59
+  },
+  {
+    "date": "2026-12-05",
+    "source": "GeekNews",
+    "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
+    "url": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Mistral이 차량의 정면충돌 변형을 수초 내 예측하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며,…",
+    "tags": [],
+    "score": 0.59
+  },
+  {
     "date": "2026-12-04",
     "source": "PyTorch KR",
     "title": "Motifcode: 국산 오픈 웨이트 모델 Motif-3의 도구 호출 특성에 맞춰 만든 터미널 코딩 에이전트",
@@ -636,37 +668,5 @@
     "summary": "Unsloth가 Dynamic V3.1 프리뷰를 적용한 Qwen3.8-27B GGUF를 공개함. 자체 평가에서 기존 양자화 모델과 같은 크기로 대부분의 벤치마크 정확도가 5~10% 개선됨2~6비트 양자화 모델 대부분을 갱신했으며, 기존 UD3와…",
     "tags": [],
     "score": 0.51
-  },
-  {
-    "date": "2026-11-14",
-    "source": "PyTorch KR",
-    "title": "Google, 에이전트가 텍스트 대신 네이티브 화면으로 답하게 하는 생성형 UI 프로토콜 A2UI 1.0 공개 (feat. MCP Apps)",
-    "url": "https://discuss.pytorch.kr/t/google-ui-a2ui-1-0-feat-mcp-apps/12496",
-    "summary": "핵심 요약 Google A2UI 팀이 2026년 11월 11일 A2UI 1.0 발표 글에서 생성형 UI 오픈 프로토콜 A2UI의 첫 안정 버전을 공개했습니다. 에이전트는 보여 줄 화면을 데이터로 설명하고, 앱은 자기가 등록한 네이티브 컴포넌트로만 그…",
-    "tags": [
-      "agent",
-      "mcp",
-      "google",
-      "release"
-    ],
-    "score": 0.76
-  },
-  {
-    "date": "2026-11-14",
-    "source": "GeekNews",
-    "title": "Claude 서비스 장애 발생",
-    "url": "https://news.hada.io/topic?id=37122&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "claude.ai, Claude API, Claude Code 등에서 오류 증가가 발생했으며, 제공된 장애 이력상 2026년 11월 13일의 두 장애는 모두 해결됨Microsoft 365 커넥터와 Claude for Outlook은 회복 조짐을…",
-    "tags": [],
-    "score": 0.63
-  },
-  {
-    "date": "2026-11-14",
-    "source": "GeekNews",
-    "title": "No AI Slop 선언문",
-    "url": "https://news.hada.io/topic?id=37128&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AIE Code Summit 2026의 발표자와 참가자들이 함께 작성한 선언문2001년 17명의 엔지니어가 문서 중심의 무거운 개발 프로세스에 맞서 애자일 선언문을 만들었듯이, AI 시대의 과제인 슬롭(slop)에 대응하는 가치와 원칙을 정리함AI…",
-    "tags": [],
-    "score": 0.61
   }
 ]
