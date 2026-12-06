@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-06",
+    "source": "GeekNews",
+    "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+    "url": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Mistral Vibe는 기존 Le Chat 기반 업무용 AI 비서와 코딩 에이전트를 하나로 통합한 제품으로, 팀의 지식과 도구를 활용하는 장시간 작업을 지원함코드베이스 전반의 코드 작성, 테스트, 배포를 지원하며, 비동기 에이전트에 작업을 맡겨…",
+    "tags": [],
+    "score": 0.86
+  },
+  {
+    "date": "2026-12-06",
+    "source": "GeekNews",
+    "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+    "url": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Freehand는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서…",
+    "tags": [],
+    "score": 0.66
+  },
+  {
+    "date": "2026-12-06",
+    "source": "PyTorch KR",
+    "title": "MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)",
+    "url": "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
+    "summary": "핵심 요약 MiniMax가 총 파라미터 2.74T, 토큰당 활성 파라미터 66B, 컨텍스트 1M 토큰의 네이티브 멀티모달 MoE 모델 MiniMax-M4를 공개했습니다. 지금은 MiniMax가 직접 서빙하는 MiniMax API(OpenRouter…",
+    "tags": [
+      "llm",
+      "agent",
+      "moe",
+      "minimax"
+    ],
+    "score": 0.6
+  },
+  {
     "date": "2026-12-05",
     "source": "PyTorch KR",
     "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
@@ -631,42 +663,5 @@
       "benchmark"
     ],
     "score": 0.52
-  },
-  {
-    "date": "2026-11-15",
-    "source": "PyTorch KR",
-    "title": "[오픈소스] HWP까지 읽는 문서 → Markdown 변환기 OpenDocKit을 만들었습니다 (LangChain, LlamaIndex, MCP 지원)",
-    "url": "https://discuss.pytorch.kr/t/hwp-markdown-opendockit-langchain-llamaindex-mcp/12505",
-    "summary": "안녕하세요. 문서를 LLM에 넣기 좋은 Markdown으로 바꿔 주는 Python 라이브러리 OpenDocKit을 만들어 오픈소스(MIT)로 공개했습니다. 사내 문서로 RAG를 만들다 보면 검색이나 모델보다 먼저 변환 단계에서 막힙니다. PDF의…",
-    "tags": [
-      "opensource",
-      "rag",
-      "mcp",
-      "python"
-    ],
-    "score": 0.62
-  },
-  {
-    "date": "2026-11-15",
-    "source": "PyTorch KR",
-    "title": "에이전트 메모리, 많이 저장하기보다 검증하고 다시 정리하기 (feat. Anthropic)",
-    "url": "https://discuss.pytorch.kr/t/feat-anthropic/12449",
-    "summary": "핵심 요약 Anthropic의 에이전트 메모리 분석은 원본 기록, 선별한 메모, 연결된 위키, 세션 시작 시 미리 제공하는 정보를 구분합니다. 실험에서는 메모리의 효과가 모델과 지침에 따라 달랐고, 검증되지 않은 추측이나 오래된 기록이 후속 작업을…",
-    "tags": [
-      "agent",
-      "anthropic",
-      "benchmark",
-      "claude"
-    ],
-    "score": 0.6
-  },
-  {
-    "date": "2026-11-15",
-    "source": "GeekNews",
-    "title": "Unsloth Qwen3.8-27B 양자화 모델, Dynamic v3.1 업데이트",
-    "url": "https://news.hada.io/topic?id=37162&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Unsloth가 Dynamic V3.1 프리뷰를 적용한 Qwen3.8-27B GGUF를 공개함. 자체 평가에서 기존 양자화 모델과 같은 크기로 대부분의 벤치마크 정확도가 5~10% 개선됨2~6비트 양자화 모델 대부분을 갱신했으며, 기존 UD3와…",
-    "tags": [],
-    "score": 0.51
   }
 ]
