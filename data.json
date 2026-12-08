@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-08",
+    "source": "GeekNews",
+    "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+    "url": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "안녕하세요, 콕탈의 옥창훈입니다.AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다.ZUZ는 AI가 사람을 평가하고, 잘 맞는 상대를 판단해 연결합니다.시간 되실 때 한번…",
+    "tags": [],
+    "score": 0.75
+  },
+  {
+    "date": "2026-12-08",
+    "source": "PyTorch KR",
+    "title": "Scenario Agent Skills: 에이전트가 게임 에셋을 만들고 Blender, Unity도 다루게 하는 스킬 185개",
+    "url": "https://discuss.pytorch.kr/t/scenario-agent-skills-blender-unity-185/12732",
+    "summary": "핵심 요약 Scenario Agent Skills는 에이전트 스킬 185개를 담은 저장소입니다. Scenario MCP로 이미지, 영상, 3D, 오디오를 만드는 생성 스킬 86개와, Blender, Unity 등 로컬 앱 8종을 직접 다루는 전문가…",
+    "tags": [
+      "claude-code",
+      "mcp",
+      "agent-skills",
+      "generative-ai"
+    ],
+    "score": 0.66
+  },
+  {
+    "date": "2026-12-08",
+    "source": "GeekNews",
+    "title": "Longitudinal simulations for evaluating AI health agents",
+    "url": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Longitudinal simulations for evaluating AI health agents",
+    "tags": [],
+    "score": 0.66
+  },
+  {
     "date": "2026-12-07",
     "source": "GeekNews",
     "title": "OpenAI mcpfs: MCP 파일시스템 도구",
@@ -631,37 +663,5 @@
       "product-launch"
     ],
     "score": 0.55
-  },
-  {
-    "date": "2026-11-17",
-    "source": "GeekNews",
-    "title": "Windows 11, 사용하는 코딩 에이전트와 개발 도구 정보를 수집함",
-    "url": "https://news.hada.io/topic?id=37327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Windows의 MissionControlAggregator.dll은 기존 시스템 이벤트에서 코딩 에이전트와 개발 도구 사용 여부를 감지해 로컬에 저장하고 진단 보고서를 생성함보고서는 개발 도구 범주 12개, CLI 에이전트 4개, 데스크톱 에이전트…",
-    "tags": [],
-    "score": 0.9
-  },
-  {
-    "date": "2026-11-17",
-    "source": "GeekNews",
-    "title": "Modern Web Guidance 1.0 - 코딩 에이전트에 최신 웹 개발 지침을 제공하는 스킬 모음",
-    "url": "https://news.hada.io/topic?id=37324&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "크롬팀의 Modern Web Guidance 1.0은 코딩 에이전트에게 웹 플랫폼 전문 지식, 권장사항, 브라우저 호환성 데이터를 제공해 성능, 접근성, 보안을 개선하도록 지원함현대화 워크플로가 기존 HTML, CSS, JavaScript,…",
-    "tags": [],
-    "score": 0.81
-  },
-  {
-    "date": "2026-11-17",
-    "source": "PyTorch KR",
-    "title": "InfraRSI: LLM 분산 학습의 설정과 코드를 함께 최적화하고 검증하는 에이전트 하네스",
-    "url": "https://discuss.pytorch.kr/t/infrarsi-llm/12473",
-    "summary": "핵심 요약 InfraRSI 논문은 LLM 분산 학습 작업의 실행 설정과 소스 코드를 함께 탐색하고, 통과한 변경만 반영하는 에이전트 하네스를 제안합니다. 코드는 InfraRSI GitHub 저장소에 공개되어 있습니다. 연구팀이 자체 측정한 결과로는…",
-    "tags": [
-      "llm",
-      "paper",
-      "agent",
-      "self-improvement"
-    ],
-    "score": 0.48
   }
 ]
