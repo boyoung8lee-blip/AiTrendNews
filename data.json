@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-10",
+    "source": "GeekNews",
+    "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
+    "url": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하려 함기본 규제 대상은 누적 학습 연산량이 10^26회 이상인 모델을 학습했거나…",
+    "tags": [],
+    "score": 0.88
+  },
+  {
+    "date": "2026-12-10",
+    "source": "GeekNews",
+    "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
+    "url": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "직접 만들어 쓰고 있는 이슈 트래커입니다. 완전 무료이고, 개인이든 회사든 마음대로 가져다 쓰고 고쳐 쓰셔도 됩니다. 팔지만 마세요. ^^써 보는 방법서버로: 저장소를 받아 docker compose up --build 하면 웹·API·DB·파일…",
+    "tags": [],
+    "score": 0.66
+  },
+  {
+    "date": "2026-12-10",
+    "source": "PyTorch KR",
+    "title": "TaskView: AI 에이전트가 MCP로 작업을 만들고 갱신하는 자체 호스팅 프로젝트 관리 도구",
+    "url": "https://discuss.pytorch.kr/t/taskview-ai-mcp/12730",
+    "summary": "핵심 요약 TaskView는 자체 호스팅 프로젝트 관리 도구입니다. Claude Code와 Cursor 같은 AI 어시스턴트가 작업을 직접 만들고 갱신하도록 MCP 서버와 Claude Code 플러그인을 함께 배포합니다. AI 어시스턴트가 할 수…",
+    "tags": [
+      "claude-code",
+      "ai-agent",
+      "mcp",
+      "self-hosted"
+    ],
+    "score": 0.61
+  },
+  {
     "date": "2026-12-09",
     "source": "GeekNews",
     "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
@@ -631,37 +663,5 @@
       "devin"
     ],
     "score": 0.64
-  },
-  {
-    "date": "2026-11-19",
-    "source": "GeekNews",
-    "title": "Tencent Hy4 Flash - 100만 토큰 컨텍스트를 지원하는 저비용 멀티모달 모델",
-    "url": "https://news.hada.io/topic?id=37434&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Tencent가 Hy4 flash를 공개함. 약 2,200억 파라미터 중 토큰당 120억 개를 활성화하며, 네이티브 멀티모달과 100만 토큰 컨텍스트를 지원함API 요금은 100만 토큰당 입력 0.070달러, 출력 0.281달러로, Hy4보다 크게…",
-    "tags": [],
-    "score": 0.71
-  },
-  {
-    "date": "2026-11-19",
-    "source": "GeekNews",
-    "title": "Microsoft AI, 가격 대비 성능을 앞세운 새 모델 7종 공개",
-    "url": "https://news.hada.io/topic?id=37419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Microsoft AI가 보안, 코딩, 이미지, 음성, 의사결정 분야의 새 모델 7종을 출시함. 실제 엔지니어링 작업을 수행하는 에이전트를 24시간 운영할 수 있는 가격대를 목표로 함MAI Code 2는 Microsoft의 일상적인 기업 코딩…",
-    "tags": [],
-    "score": 0.7
-  },
-  {
-    "date": "2026-11-19",
-    "source": "PyTorch KR",
-    "title": "GPT-6.2 Astra 및 Sol 프롬프팅 가이드: 대화 이력을 고치면 추론이 버려지는 API 변경과 대응법",
-    "url": "https://discuss.pytorch.kr/t/gpt-6-2-astra-sol-api/12563",
-    "summary": "핵심 요약 OpenAI의 GPT-6.2 사용 가이드에 따르면, GPT-6.2부터 API는 대화 중간에 이력이 바뀐 것을 감지하면 그 뒤의 추론 항목을 버립니다. 도구 결과를 줄이거나 개발자 메시지를 고치는 통합은 비용과 품질이 함께 나빠질 수…",
-    "tags": [
-      "llm",
-      "agent",
-      "openai",
-      "codex"
-    ],
-    "score": 0.63
   }
 ]
