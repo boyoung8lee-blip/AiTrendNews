@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-11",
+    "source": "GeekNews",
+    "title": "Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원",
+    "url": "https://news.hada.io/topic?id=38801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Romacs 0.1.0은 코드 편집, 웹, PDF, 메일, 터미널, 노트, 에이전트 조율을 하나의 프로그래밍 가능한 환경으로 통합하려는 Rust 기반 Emacs Lisp 머신임Rust 기반 버퍼와 렌더링 스레드, 별도 작업 VM으로 작업을 분리하면서…",
+    "tags": [],
+    "score": 0.9
+  },
+  {
+    "date": "2026-12-11",
+    "source": "GeekNews",
+    "title": "미 하원 법안 2건, KYC 확인과 가중치 공개 금지로 오픈웨이트 AI 겨냥",
+    "url": "https://news.hada.io/topic?id=38795&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "미 하원에서 추진 중인 초당적 법안 TRACE Act와 SAFE AI Act가 각각 중국발 AI 다운로드의 신원 확인과 미국 내 모델 가중치 공개를 제한할 수 있다는 비판을 받음TRACE Act는 Hugging Face와 GitHub 등에서 중국발…",
+    "tags": [],
+    "score": 0.67
+  },
+  {
+    "date": "2026-12-11",
+    "source": "PyTorch KR",
+    "title": "MFlashKV: GPU가 원격 SSD에서 KV 캐시를 직접 읽어 오는 MiniMax M4 서빙 기법 (단, 코드 공개는 I/O 계층뿐)",
+    "url": "https://discuss.pytorch.kr/t/mflashkv-gpu-ssd-kv-minimax-m4-i-o/12774",
+    "summary": "핵심 요약 MiniMax의 MFlashKV 논문은 MiniMax-M4를 서빙할 때 전체 KV(키-값) 캐시 기록을 여러 서버의 SSD 풀에 두고, 각 층이 읽을 블록을 2개 층 앞에서 확정해 그동안 GPU HBM(High Bandwidth…",
+    "tags": [
+      "llm-inference",
+      "kv-cache",
+      "minimax",
+      "sparse-attention"
+    ],
+    "score": 0.66
+  },
+  {
     "date": "2026-12-10",
     "source": "GeekNews",
     "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
@@ -626,42 +658,5 @@
       "release"
     ],
     "score": 0.54
-  },
-  {
-    "date": "2026-11-20",
-    "source": "GeekNews",
-    "title": "이해 가능성을 위한 설계",
-    "url": "https://news.hada.io/topic?id=37494&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "LLM이 코드를 더 많이 작성할수록 개발자의 핵심 책임은 코드 품질 판단과 검토에 있음. 생성된 코드를 이해하지 못하면 LLM은 복잡성을 빠르게 늘리는 도구에 그칠 수 있음계약에 의한 설계, 데이터 불변식, 부수 효과와 전역 상태 의존성의 격리를…",
-    "tags": [],
-    "score": 0.8
-  },
-  {
-    "date": "2026-11-20",
-    "source": "PyTorch KR",
-    "title": "ECC: 계획, 테스트, 리뷰, 기억 절차를 Claude Code와 Codex 등 코딩 에이전트에 설치하는 도구 (이전 Everything Claude Code)",
-    "url": "https://discuss.pytorch.kr/t/ecc-claude-code-codex-everything-claude-code/12585",
-    "summary": "핵심 요약 ECC는 PyTorchKR이 2026년 1월에 소개한 Everything Claude Code의 새 이름입니다. 1월 18일 커밋에는 에이전트 9개, 스킬 7개, 명령 9개가 있었습니다. 지금 main 브랜치에는 에이전트 72개, 스킬…",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "codex",
-      "agent-skills"
-    ],
-    "score": 0.66
-  },
-  {
-    "date": "2026-11-20",
-    "source": "PyTorch KR",
-    "title": "코딩 에이전트 Devin이 만든 사내 도구를 클라우드 머신에서 바로 실행하고 운영하는 Devin Apps 출시",
-    "url": "https://discuss.pytorch.kr/t/devin-devin-apps/12555",
-    "summary": "핵심 요약 Cognition은 2026년 11월 13일 Introducing Devin Apps 발표 글에서 Devin이 만든 웹 앱을 Devin의 클라우드 머신에서 바로 호스팅하는 Devin Apps를 공개했습니다. 팀은 고정 URL 하나로 그…",
-    "tags": [
-      "ai-agent",
-      "coding-agent",
-      "product-launch",
-      "devin"
-    ],
-    "score": 0.64
   }
 ]
