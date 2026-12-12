@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-12",
+    "source": "GeekNews",
+    "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+    "url": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "모바일 앱, 웹앱, 웹사이트에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원실행 중인 앱을 열 수…",
+    "tags": [],
+    "score": 0.75
+  },
+  {
+    "date": "2026-12-12",
+    "source": "PyTorch KR",
+    "title": "AITHOR Foundry: AI 에이전트 코드를 실행하지 않고 검사하고 승인한 변경만 내보내는 오픈소스 배포 관문",
+    "url": "https://discuss.pytorch.kr/t/aithor-foundry-ai/12797",
+    "summary": "안녕하세요. 제가 만든 오픈소스 도구를 소개드립니다. AI 에이전트 코드를 배포하기 전에 검토하고, 사람이 승인한 변경만 내보내는 도구입니다. 왜 만들었나 배포하기 직전에 걸러야 할 문제가 있는 경우가 있습니다. 예를 들어 에이전트가 사용자 입력을…",
+    "tags": [
+      "opensource",
+      "ai-agent",
+      "security",
+      "langgraph"
+    ],
+    "score": 0.7
+  },
+  {
+    "date": "2026-12-12",
+    "source": "PyTorch KR",
+    "title": "Boring Marketing Skills: 지역 사업체의 구글 리뷰와 광고 효과까지 점검하는 AI 에이전트 스킬 32개",
+    "url": "https://discuss.pytorch.kr/t/boring-marketing-skills-ai-32/12780",
+    "summary": "핵심 요약 Boring Marketing Skills는 Claude Code, Codex, Cursor 같은 코딩 에이전트에 설치하는 마케팅 스킬 32개 모음입니다. 첫 실행에서 사업체의 사이트와 리뷰를 읽어 브랜드 파일을 만들고, 다른 스킬이 이…",
+    "tags": [
+      "claude-code",
+      "codex",
+      "agent-skills",
+      "marketing"
+    ],
+    "score": 0.66
+  },
+  {
     "date": "2026-12-11",
     "source": "GeekNews",
     "title": "Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원",
@@ -626,37 +663,5 @@
       "product-launch"
     ],
     "score": 0.52
-  },
-  {
-    "date": "2026-11-21",
-    "source": "GeekNews",
-    "title": "외력이 없는 Euler와 Navier-Stokes 방정식의 특이점과 일반화 리만 가설",
-    "url": "https://news.hada.io/topic?id=37546&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AI를 활용한 Euler 방정식, Navier-Stokes 방정식, 일반화 리만 가설의 증명 자료가 공개됨. 사람이 읽을 수 있는 논증까지 정리된 결과부터, 방대한 Lean 코드의 검증과 해석이 진행 중인 결과까지 단계가 다름외력이 없는 3차원…",
-    "tags": [],
-    "score": 0.76
-  },
-  {
-    "date": "2026-11-21",
-    "source": "GeekNews",
-    "title": "우리는 개발자들에게 알리지도 않고 아키텍트로 승진시켰다",
-    "url": "https://news.hada.io/topic?id=37548&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AI에 요구사항만 전달하고 아키텍처를 지정하지 않으면, 성능과 데이터 설계에 관한 결정까지 AI에 맡기게 됨Google Forms 애드온에서 AI가 작성한 설치 로그 코드가 사용자 이메일과 ID를 차례로 조회하면서, 정적인 환영 화면을 띄우는 데…",
-    "tags": [],
-    "score": 0.65
-  },
-  {
-    "date": "2026-11-21",
-    "source": "PyTorch KR",
-    "title": "Sevren, 휴대폰에서 오프라인으로 돌아가는 10B-A1B 추론 모델 Embla 1 공개 (feat. embla-metal)",
-    "url": "https://discuss.pytorch.kr/t/sevren-10b-a1b-embla-1-feat-embla-metal/12556",
-    "summary": "핵심 요약 덴마크 코펜하겐의 AI 연구소 Sevren이 휴대폰에서 실행하도록 설계한 추론 모델 Embla 1을 Embla 1 발표 글과 함께 공개했습니다. 전체 10B(이 중 3B는 Engram 표) 파라미터에 토큰당 활성 파라미터는 1B인 MoE…",
-    "tags": [
-      "llm",
-      "on-device",
-      "moe",
-      "release"
-    ],
-    "score": 0.54
   }
 ]
