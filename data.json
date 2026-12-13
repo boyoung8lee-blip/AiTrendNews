@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-13",
+    "source": "GeekNews",
+    "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+    "url": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의 변경으로 필요한 정보가 보이도록 UI를 개선함릴리스 관리…",
+    "tags": [],
+    "score": 0.9
+  },
+  {
+    "date": "2026-12-13",
+    "source": "PyTorch KR",
+    "title": "OpenResearch: Claude Code와 Codex가 논문 조사부터 GPU 실험까지 이어가게 하는 로컬 연구 하네스",
+    "url": "https://discuss.pytorch.kr/t/openresearch-claude-code-codex-gpu/12777",
+    "summary": "핵심 요약 OpenResearch는 논문을 찾고 토론하는 연구 플랫폼 alphaXiv가 만든 데스크톱 앱과 orx CLI입니다. 이미 쓰고 있는 Claude Code, Codex, OpenCode, Cursor, Google Antigravity에…",
+    "tags": [
+      "claude-code",
+      "coding-agent",
+      "autoresearch",
+      "research-agent"
+    ],
+    "score": 0.61
+  },
+  {
+    "date": "2026-12-13",
+    "source": "PyTorch KR",
+    "title": "Meta, 소형 에이전트 실행 모델 Muse Ember 1.1 출시: AA 지수 36 → 41, 토큰 가격 30% 인하 (12월 15일까지 무료)",
+    "url": "https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784",
+    "summary": "핵심 요약 Meta가 2026년 12월 8일 Muse Ember 1.1 발표 글에서 소형 실행 모델 Muse Ember의 새 버전을 출시했습니다. Artificial Analysis 종합 지수는 1.0의 36점에서 41점으로 올랐고, 같은 최대 추론…",
+    "tags": [
+      "llm",
+      "agent",
+      "benchmark",
+      "meta"
+    ],
+    "score": 0.58
+  },
+  {
     "date": "2026-12-12",
     "source": "GeekNews",
     "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
@@ -631,37 +668,5 @@
       "moe"
     ],
     "score": 0.53
-  },
-  {
-    "date": "2026-11-22",
-    "source": "GeekNews",
-    "title": "5.4 GB 메모리의 Inkling-2-Mini",
-    "url": "https://news.hada.io/topic?id=37595&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "LookAtMyQuant가 Inkling-2-Mini의 텍스트 가중치를 18.89 GB에서 5.38 GB로 압축함. 이 수치는 가중치 크기이며, 공개된 M5 Max 실행 측정의 활성 RAM 사용량은 5.98 GB임5.38 GB 모델은 GSM8K…",
-    "tags": [],
-    "score": 0.61
-  },
-  {
-    "date": "2026-11-22",
-    "source": "PyTorch KR",
-    "title": "[도구 공개] 에이전트가 쓴 보고서의 숫자마다 영수증을 붙이는 스킬, receipts",
-    "url": "https://discuss.pytorch.kr/t/receipts/12592",
-    "summary": "에이전트에게 보고서를 쓰게 하면 끝에 \"숫자를 모두 확인했습니다\"라는 말이 붙곤 합니다. 그런데 어느 숫자를 무엇과 대조했는지는 남지 않습니다. 일부만 확인했거나 확인하지 않았어도 읽는 사람은 구별할 수 없습니다. receipts는 이 확인을 코드에…",
-    "tags": [],
-    "score": 0.52
-  },
-  {
-    "date": "2026-11-22",
-    "source": "PyTorch KR",
-    "title": "OpenAI, 에이전트가 실제 카드번호 없이 결제하는 ChatGPT Wallet 출시: 구매마다 생체 인증 (미국, Pro 요금제 한정)",
-    "url": "https://discuss.pytorch.kr/t/openai-chatgpt-wallet-pro/12538",
-    "summary": "핵심 요약 OpenAI가 2026년 11월 13일 ChatGPT Wallet 발표 글에서 에이전트가 사용자의 실제 카드 정보를 보지 않고 결제하는 지갑을 공개했습니다. 사용자는 구매마다 품목, 총액, 카드를 확인하고 Face ID나 지문으로…",
-    "tags": [
-      "agent",
-      "openai",
-      "chatgpt",
-      "product-launch"
-    ],
-    "score": 0.52
   }
 ]
