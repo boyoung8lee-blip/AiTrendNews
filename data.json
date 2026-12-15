@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-15",
+    "source": "GeekNews",
+    "title": "Show GN: 모두다AI (모두다아이) - '모두의 AI'의 이음큐브·에이닷올·톡톡박사를 한 번에 질문하는 Chrome 확장도구",
+    "url": "https://news.hada.io/topic?id=39049&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "모두다아이는 오늘 출시된 '모두의 AI'의 세 서비스(KT 이음큐브, SKT 에이닷올, 카카오 톡톡박사)에 같은 질문을 보내고, 세 답변을 한 화면에서 나란히 비교하는 Chrome 확장 프로그램입니다. 같은 Chrome에서 세 서비스에 로그인해 두고…",
+    "tags": [],
+    "score": 0.76
+  },
+  {
+    "date": "2026-12-15",
+    "source": "PyTorch KR",
+    "title": "Pixel Agents: 여러 Claude Code 에이전트의 작업 상태를 픽셀 아트 사무실로 한눈에 보여주는 도구",
+    "url": "https://discuss.pytorch.kr/t/pixel-agents-claude-code/12855",
+    "summary": "핵심 요약 Pixel Agents는 터미널에서 실행 중인 Claude Code 세션마다 픽셀 아트 캐릭터를 하나씩 배정하고, 파일 편집과 검색, 입력 대기 같은 상태를 사무실 속 캐릭터의 동작으로 보여주는 도구입니다. VS Code 확장과 npx…",
+    "tags": [
+      "claude-code",
+      "coding-agent",
+      "developer-tools",
+      "vscode-extension"
+    ],
+    "score": 0.71
+  },
+  {
+    "date": "2026-12-15",
+    "source": "GeekNews",
+    "title": "AI 에이전트에게 '망상적(Delusional)' 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
+    "url": "https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "핵심 배경: 왜 '망상적' 프롬프트가 필요한가기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이 있음에이전트가 수 시간씩 자율적으로 코딩하고 검증할…",
+    "tags": [],
+    "score": 0.66
+  },
+  {
     "date": "2026-12-14",
     "source": "GeekNews",
     "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
@@ -626,42 +658,5 @@
     "summary": "PrismML이 Qwen3.8 27B 기반 Ternary Bonsai 2.5 27B를 공개함. 이전 버전의 5.9GB 모델 크기를 유지하면서 에이전트 코딩, 여러 턴에 걸친 도구 사용, 다단계 작업 실행을 강화함연속된 도구 호출에서 결과 해석, 실패…",
     "tags": [],
     "score": 0.64
-  },
-  {
-    "date": "2026-11-24",
-    "source": "GeekNews",
-    "title": "NariQ: BF16 수준의 Qwen3.8-27B를 10GB 파일에 담다",
-    "url": "https://news.hada.io/topic?id=37749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "NariQ v1은 Qwen3.8-27B를 가중치당 3비트, 2.5비트, 2비트로 양자화한 GGUF 모델로, 3비트와 2.5비트 버전은 공개된 장기 에이전트 작업, 수학, 이미지 이해 평가에서 BF16 수준의 성능을 보임실제 코딩 에이전트 실행…",
-    "tags": [],
-    "score": 0.76
-  },
-  {
-    "date": "2026-11-24",
-    "source": "PyTorch KR",
-    "title": "Thinking Machines Lab, 32GB Mac에서 돌아가는 루프 트랜스포머 Inkling 2 Mini 공개",
-    "url": "https://discuss.pytorch.kr/t/thinking-machines-lab-32gb-mac-inkling-2-mini/12612",
-    "summary": "핵심 요약 Thinking Machines Lab이 Inkling 2 Mini 소개 글에서 총 26.4B, 활성 3.4B 파라미터의 MoE 모델을 Apache 2.0 가중치로 공개했습니다. 가운데 12개 층을 같은 가중치로 세 번 돌리는 루프…",
-    "tags": [
-      "local-llm",
-      "open-weights",
-      "moe",
-      "release"
-    ],
-    "score": 0.6
-  },
-  {
-    "date": "2026-11-24",
-    "source": "PyTorch KR",
-    "title": "skill-distill: Claude Code와 Codex의 성공 세션을 오픈 웨이트 모델이 재현하도록 스킬로 다듬는 루프",
-    "url": "https://discuss.pytorch.kr/t/skill-distill-claude-code-codex/12609",
-    "summary": "핵심 요약 skill-distill은 Claude Code나 Codex가 잘 끝낸 세션을, 오픈 웨이트 모델이 같은 작업을 재현할 수 있는 스킬(SKILL.md)로 바꾸는 에이전트 스킬입니다. 선생 에이전트가 스킬을 쓰고, 학생 모델을 깨끗한 시작…",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "codex",
-      "agent-skills"
-    ],
-    "score": 0.6
   }
 ]
