@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-16",
+    "source": "PyTorch KR",
+    "title": "P-Accept: 내가 작성한 논문 초안을 전년도 채택 논문 10편과 블라인드로 비교하여 학회 채택 확률을 추정하는 도구",
+    "url": "https://discuss.pytorch.kr/t/p-accept-10/12854",
+    "summary": "핵심 요약 P-Accept는 논문 초안을 목표 학회의 전년도 채택 논문 10편과 이름을 가린 채 섞어 LLM이 순위를 매기게 하는 명령줄 도구이자 에이전트 스킬입니다. 이 순위를 ICLR 2023 OpenReview 데이터로 보정해 채택 확률로…",
+    "tags": [
+      "llm-evaluation",
+      "agent-skill",
+      "calibration",
+      "iclr"
+    ],
+    "score": 0.8
+  },
+  {
+    "date": "2026-12-16",
+    "source": "PyTorch KR",
+    "title": "Google, 한국 포함 4개국에 Gemini 에이전트 무료 출시: 하나의 대화에서 백그라운드 작업과 선제 알림 (단, 한국은 전화와 결제 제외)",
+    "url": "https://discuss.pytorch.kr/t/google-4-gemini/12865",
+    "summary": "핵심 요약 Google은 12월 14일 Gemini 에이전트 발표 글에서 새 Gemini 에이전트를 공개했습니다. 질문, 진행 중인 계획, 백그라운드 작업을 하나의 연속된 대화로 묶었고, 미국, 캐나다, 호주, 한국에서 무료로 순차 제공합니다.…",
+    "tags": [
+      "agent",
+      "google",
+      "product-launch",
+      "gemini"
+    ],
+    "score": 0.79
+  },
+  {
+    "date": "2026-12-16",
+    "source": "GeekNews",
+    "title": "Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델",
+    "url": "https://news.hada.io/topic?id=39091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Google이 텍스트, 이미지, 오디오, 동영상, PDF를 직접 처리하는 의사결정 모델 Gemini Decision 2를 출시하고 Google AI Studio와 Gemini for business에서 공개함생성형 모델처럼 텍스트를 순차적으로…",
+    "tags": [],
+    "score": 0.77
+  },
+  {
     "date": "2026-12-15",
     "source": "GeekNews",
     "title": "Show GN: 모두다AI (모두다아이) - '모두의 AI'의 이음큐브·에이닷올·톡톡박사를 한 번에 질문하는 Chrome 확장도구",
@@ -626,37 +663,5 @@
     "summary": "LLM은 사용자의 기존 태도를 증폭함. 호기심과 책임감이 강한 엔지니어는 구현과 검증의 범위를 넓힐 수 있지만, 무책임한 엔지니어는 생성된 코드를 이해하지 않은 채 더 빠르게 배포할 수 있음책임감 있는 엔지니어에게 부족했던 것은 의지보다 시간이었음.…",
     "tags": [],
     "score": 0.57
-  },
-  {
-    "date": "2026-11-25",
-    "source": "GeekNews",
-    "title": "오픈 소스에서 월 반복 매출 2만 달러까지: EmailEngine의 여정",
-    "url": "https://news.hada.io/topic?id=37804&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "이메일 계정을 REST API로 다루는 EmailEngine은 무료 오픈소스와 선택적 상업용 라이선스 판매에서 사용에 유료 구독이 필요한 소스 공개형 소프트웨어로 전환한 뒤, 월 반복 매출 2만 달러에 도달함고객들은 AGPL 대신 MIT 라이선스를…",
-    "tags": [],
-    "score": 0.69
-  },
-  {
-    "date": "2026-11-25",
-    "source": "PyTorch KR",
-    "title": "하네스 기반, RL로 학습한 Qwen3.8-27B LoRA 어댑터 공개: 정확도는 상승하면서 도구 호출 횟수는 감소",
-    "url": "https://discuss.pytorch.kr/t/rl-qwen3-8-27b-lora/12610",
-    "summary": "핵심 요약 Hugging Face 연구진이 2026년 11월 20일 Introducing harness adapters 블로그 글을 공개했습니다. 연구진은 Qwen3.8-27B 가중치를 고정한 채, pi, OpenCode, Hermes Agent…",
-    "tags": [
-      "coding-agent",
-      "reinforcement-learning",
-      "qwen",
-      "hugging-face"
-    ],
-    "score": 0.65
-  },
-  {
-    "date": "2026-11-25",
-    "source": "GeekNews",
-    "title": "Ternary Bonsai 2.5 27B - 5.9GB 크기를 유지하며 에이전트 코딩을 강화한 로컬 AI 모델",
-    "url": "https://news.hada.io/topic?id=37796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "PrismML이 Qwen3.8 27B 기반 Ternary Bonsai 2.5 27B를 공개함. 이전 버전의 5.9GB 모델 크기를 유지하면서 에이전트 코딩, 여러 턴에 걸친 도구 사용, 다단계 작업 실행을 강화함연속된 도구 호출에서 결과 해석, 실패…",
-    "tags": [],
-    "score": 0.64
   }
 ]
