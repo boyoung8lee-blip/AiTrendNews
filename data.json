@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-18",
+    "source": "GeekNews",
+    "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
+    "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 잠재적 발견 수만 건 중 유망한 수백 건을 선별해 공개함수천 개의 에이전트가 자율적으로 역할을 나눠 탐색하고, 다른 에이전트들이 비판적 검토와 분석 재현, 문헌…",
+    "tags": [],
+    "score": 0.73
+  },
+  {
+    "date": "2026-12-18",
+    "source": "GeekNews",
+    "title": "Mistral 5 Flash와 Nano 출시, Flash는 100만 토큰 컨텍스트 지원",
+    "url": "https://news.hada.io/topic?id=39187&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Mistral AI가 자사 API에 Mistral 5 Flash와 Mistral 5 Nano 모델을 추가함Flash는 100만 토큰 컨텍스트 윈도우를 갖추고 도구 사용과 이미지 입력을 지원함활성 파라미터 수는 Flash가 240억 개, Nano가…",
+    "tags": [],
+    "score": 0.71
+  },
+  {
+    "date": "2026-12-18",
+    "source": "PyTorch KR",
+    "title": "프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발: LLM 동작 원리부터 에이전트 코드 검증까지 다룬 무료 온라인 교재",
+    "url": "https://discuss.pytorch.kr/t/llm/12878",
+    "summary": "핵심 요약 프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발은 Oleg Gurov가 공개한 무료 교재입니다. 언어 모델이 다음 토큰을 고르는 원리부터 코딩 에이전트에게 맡긴 작업을 명세, 인수 테스트, 독립 리뷰로 검증하는 절차까지 4부 72개…",
+    "tags": [
+      "coding-agent",
+      "agent-skills",
+      "prompt-engineering",
+      "llama-cpp"
+    ],
+    "score": 0.7
+  },
+  {
     "date": "2026-12-17",
     "source": "GeekNews",
     "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
@@ -636,37 +668,5 @@
       "education"
     ],
     "score": 0.59
-  },
-  {
-    "date": "2026-11-27",
-    "source": "GeekNews",
-    "title": "Google, AI 에이전트의 Workspace 접근에 자사 MCP 의무화… 공개 Gmail MCP로는 메일 발송 불가",
-    "url": "https://news.hada.io/topic?id=37919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "2027년 2월 1일부터 AI 에이전트가 Gmail이나 Drive 등 Google Workspace 데이터에 접근하려면 Google 공식 MCP 서버나 Workspace CLI를 사용해야 함공개 Gmail MCP 서버는 검색, 읽기, 초안 생성은…",
-    "tags": [],
-    "score": 0.85
-  },
-  {
-    "date": "2026-11-27",
-    "source": "GeekNews",
-    "title": "AI 덕분에 셀프 호스팅이 다시 즐거워졌다",
-    "url": "https://news.hada.io/topic?id=37928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "기존 서비스를 유지하는 데 그쳤던 개인 셀프 호스팅 환경에서 AI 코딩 에이전트가 설정 변경과 실험의 수고를 줄이면서, 새로운 기술과 서비스를 시도하는 재미가 되살아남Git 저장소로 관리하던 Docker Compose 파일과 스크립트를 AI와 함께…",
-    "tags": [],
-    "score": 0.6
-  },
-  {
-    "date": "2026-11-27",
-    "source": "PyTorch KR",
-    "title": "vLLM-GR 공개: 생성형 추천 모델의 넓은 빔 서치를 요청 하나로 처리하는 vLLM 확장 소개",
-    "url": "https://discuss.pytorch.kr/t/vllm-gr-vllm/12648",
-    "summary": "핵심 요약 vLLM 프로젝트가 발표 글에서 생성형 추천 모델용 서빙 확장 vLLM-GR 0.30.0을 공개했습니다. 사용자 이력 하나로 빔 서치 전체를 한 요청 안에서 실행하고, 후보 아이템 ID와 점수를 한 번에 돌려줍니다. 현재 지원 모델은…",
-    "tags": [
-      "opensource",
-      "vllm",
-      "inference",
-      "recommendation"
-    ],
-    "score": 0.5
   }
 ]
