@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-17",
+    "source": "GeekNews",
+    "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
+    "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1과 주로 영어에 최적화한 Gemini Live Duplex 1을 공개함Gemini Live Duplex 1은 전이중(full-duplex) 방식으로…",
+    "tags": [],
+    "score": 0.75
+  },
+  {
+    "date": "2026-12-17",
+    "source": "PyTorch KR",
+    "title": "DeepSeek, 병렬 도구 호출로 작업 시간을 줄이고 Computer Use를 지원하는 V4.1-Flash-1214 공개 (구조와 API 가격은 그대로)",
+    "url": "https://discuss.pytorch.kr/t/deepseek-computer-use-v4-1-flash-1214-api/12864",
+    "summary": "핵심 요약 DeepSeek이 V4.1-Flash의 세 번째 체크포인트 DeepSeek-V4.1-Flash-1214를 MIT 라이선스로 공개하고, 웹, 앱, API의 deepseek-flash를 이 모델로 바꿨습니다. 모델…",
+    "tags": [
+      "llm",
+      "agent",
+      "moe",
+      "deepseek"
+    ],
+    "score": 0.69
+  },
+  {
+    "date": "2026-12-17",
+    "source": "PyTorch KR",
+    "title": "OpenAI, 화면을 실시간 영상으로 보며 Mac을 조작하는 ChatGPT Skydive 출시 (Pro, Business 요금제 한정)",
+    "url": "https://discuss.pytorch.kr/t/openai-mac-chatgpt-skydive-pro-business/12862",
+    "summary": "핵심 요약 OpenAI가 2026년 12월 14일 Skydive 발표 글에서 macOS용 ChatGPT 데스크톱 앱의 새 컴퓨터 사용 인터페이스 Skydive를 공개했습니다. 음성이나 글로 지시하면 화면을 보고 직접 클릭하고 입력합니다. 같은…",
+    "tags": [
+      "agent",
+      "openai",
+      "chatgpt",
+      "product-launch"
+    ],
+    "score": 0.65
+  },
+  {
     "date": "2026-12-16",
     "source": "PyTorch KR",
     "title": "P-Accept: 내가 작성한 논문 초안을 전년도 채택 논문 10편과 블라인드로 비교하여 학회 채택 확률을 추정하는 도구",
@@ -631,37 +668,5 @@
       "recommendation"
     ],
     "score": 0.5
-  },
-  {
-    "date": "2026-11-26",
-    "source": "GeekNews",
-    "title": "LLM으로 문서 없는 9달러 AliExpress ‘YP3’ MP3 플레이어에 Rockbox 포팅하기",
-    "url": "https://news.hada.io/topic?id=37853&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "RAM이 512 KiB뿐인 9달러 MP3 플레이어에 오픈소스 음악 재생 펌웨어 Rockbox를 이식함. LLM이 코드를 작성하고 사람이 개발 방향과 테스트를 맡아, 약 일주일 만에 부팅과 음악 재생에 성공한 뒤 한 달가량 최적화와 버그 수정을…",
-    "tags": [],
-    "score": 0.61
-  },
-  {
-    "date": "2026-11-26",
-    "source": "PyTorch KR",
-    "title": "Hugging Face가 공개한 에이전트 평가를 위한 구축 가이드",
-    "url": "https://discuss.pytorch.kr/t/hugging-face/12636",
-    "summary": "핵심 요약 Hugging Face가 2026년 11월 23일 에이전트 평가 구축 가이드를 공개했습니다. 공개 과제인 그래핀 라만 스펙트럼 피팅을 가져와 8단계로 다시 만드는 과정을 보여 줍니다. 피크를 피팅하지 않고 높이만 읽는 지름길 스크립트가…",
-    "tags": [
-      "agent",
-      "benchmark",
-      "hugging-face",
-      "guide"
-    ],
-    "score": 0.6
-  },
-  {
-    "date": "2026-11-26",
-    "source": "GeekNews",
-    "title": "똑똑하고 진심으로 책임지는 사람들은 도구를 쓴다",
-    "url": "https://news.hada.io/topic?id=37851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "LLM은 사용자의 기존 태도를 증폭함. 호기심과 책임감이 강한 엔지니어는 구현과 검증의 범위를 넓힐 수 있지만, 무책임한 엔지니어는 생성된 코드를 이해하지 않은 채 더 빠르게 배포할 수 있음책임감 있는 엔지니어에게 부족했던 것은 의지보다 시간이었음.…",
-    "tags": [],
-    "score": 0.57
   }
 ]
