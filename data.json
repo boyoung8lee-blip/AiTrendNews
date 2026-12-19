@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-20",
+    "source": "PyTorch KR",
+    "title": "unslop-anything: 모바일 앱과 웹에서 AI가 만든 티와 사용성 문제를 찾아 고치는 코딩 에이전트 스킬",
+    "url": "https://discuss.pytorch.kr/t/unslop-anything-ai/12856",
+    "summary": "핵심 요약 unslop-anything은 Claude Code, Codex, Cursor 같은 코딩 에이전트에 설치하는 스킬로, 모바일 앱과 웹 화면에서 AI가 만든 티가 나는 요소와 사용성 문제를 진단하고 고칩니다. SwiftUI, Jetpack…",
+    "tags": [
+      "claude-code",
+      "agent-skills",
+      "accessibility",
+      "mobile-app"
+    ],
+    "score": 0.63
+  },
+  {
+    "date": "2026-12-20",
+    "source": "PyTorch KR",
+    "title": "code-proof: Meta가 공개한, 코딩 에이전트가 Lean 4로 버그를 찾고 C 코드의 정확성까지 증명하는 스킬",
+    "url": "https://discuss.pytorch.kr/t/code-proof-meta-lean-4-c/12866",
+    "summary": "핵심 요약 Meta Superintelligence Labs가 Code Proof For Everybody 글과 함께, AI 에이전트가 Lean 4로 코드의 성질을 증명하도록 돕는 저장소 3개를 공개했습니다. 에이전트 스킬 code-proof, 그…",
+    "tags": [
+      "coding-agent",
+      "agent-skills",
+      "meta",
+      "security"
+    ],
+    "score": 0.62
+  },
+  {
+    "date": "2026-12-20",
+    "source": "GeekNews",
+    "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
+    "url": "https://news.hada.io/topic?id=39323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도한 부담을 지우고 있음논문 수로 연구자를 평가하는 기존 관행에 AI를 통한 연구 자동화가 더해지면서 투고가…",
+    "tags": [],
+    "score": 0.6
+  },
+  {
     "date": "2026-12-19",
     "source": "GeekNews",
     "title": "Gemini Helium - 대량 작업을 빠르게 처리하는 Google의 AI 모델",
@@ -631,37 +668,5 @@
       "quantization"
     ],
     "score": 0.6
-  },
-  {
-    "date": "2026-11-29",
-    "source": "GeekNews",
-    "title": "이 경쟁은 불가피하지 않다",
-    "url": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AI가 사람의 작업을 돕던 도구에서 완성된 결과를 내놓는 시스템으로 바뀌면서, 인간이 주도하는 역할이 줄고 통제하지 못할지도 모를 미래를 향한 경쟁이 진행되고 있음대형 AI 연구소들이 추구하는 재귀적 자기 개선은 지능이 더 많은 지능을 만들다가…",
-    "tags": [],
-    "score": 0.61
-  },
-  {
-    "date": "2026-11-29",
-    "source": "PyTorch KR",
-    "title": "shrink-anything: 내 테스트가 통과할 때만 죽은 코드와 안 쓰는 의존성을 지우는 정리 도구",
-    "url": "https://discuss.pytorch.kr/t/shrink-anything/12675",
-    "summary": "핵심 요약 shrink-anything은 아무도 부르지 않는 함수, 아무도 불러오지 않는 파일과 패키지, 어디에서도 참조하지 않는 이미지를 지운 뒤 프로젝트의 테스트 명령을 다시 실행합니다. 테스트가 통과한 삭제만 남기고, 테스트를 깨뜨린 삭제는…",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "mcp",
-      "rust"
-    ],
-    "score": 0.59
-  },
-  {
-    "date": "2026-11-29",
-    "source": "GeekNews",
-    "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
-    "url": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 현대 암호화 기술의 근간이 되는 수학적 난제도 곧 풀릴 수 있다고 경고함필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 최근…",
-    "tags": [],
-    "score": 0.59
   }
 ]
