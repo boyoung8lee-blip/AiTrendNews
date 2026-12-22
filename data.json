@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-23",
+    "source": "PyTorch KR",
+    "title": "Opensky: Skydive처럼 음성으로 Mac, Windows, Linux 데스크톱을 조작하는 오픈소스 AI 에이전트",
+    "url": "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893",
+    "summary": "핵심 요약 Opensky는 음성이나 텍스트로 지시하면 앱을 열고, 버튼을 가리키고, 클릭, 스크롤, 입력을 대신하는 데스크톱 AI 에이전트입니다. OpenAI Skydive가 macOS용 ChatGPT 앱에서만 동작하는 것과 달리…",
+    "tags": [
+      "mit-license",
+      "ollama",
+      "electron",
+      "whisper"
+    ],
+    "score": 0.68
+  },
+  {
+    "date": "2026-12-23",
+    "source": "GeekNews",
+    "title": "Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도",
+    "url": "https://news.hada.io/topic?id=39503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "절차를 한 줄에 하나씩 쓰면 흐름도가 그려지고, 그림에서 단계 이름을 고치면 원문 줄도 함께 바뀌는 오픈소스 편집기브라우저(WebAssembly)와 CLI가 같은 Rust 엔진으로 렌더링과 경로 검사 수행MCP 서버 내장: Claude…",
+    "tags": [],
+    "score": 0.68
+  },
+  {
+    "date": "2026-12-23",
+    "source": "PyTorch KR",
+    "title": "Anthropic, Claude Code 모범 사례 가이드 공개: 프롬프트 대신 거부 규칙, 샌드박스, Stop 훅으로 강제",
+    "url": "https://discuss.pytorch.kr/t/anthropic-claude-code-stop/12913",
+    "summary": "핵심 요약 Rethinking Claude Code best practices는 Anthropic의 Lydia Hallie가 2026년 12월 16일에 공개한 가이드입니다. 저자는 Claude Code 모범 사례의 중심이 프롬프트 작성에서…",
+    "tags": [
+      "claude-code",
+      "agent",
+      "coding-agent",
+      "anthropic"
+    ],
+    "score": 0.67
+  },
+  {
     "date": "2026-12-22",
     "source": "GeekNews",
     "title": "코딩 에이전트 로그를 올려 오픈소스 LLM 연구를 가속하세요",
@@ -641,37 +678,5 @@
     "summary": "OpenCode, Codex, Claude Code의 세션을 한 터미널 목록에서 찾아 이어서 실행할 수 있는 도구를 만들었습니다. 제목이나 프로젝트명으로 검색하고 마지막 질문을 미리 본 뒤 Enter를 누르면, 그 세션이 원래 작업하던 디렉터리에서…",
     "tags": [],
     "score": 0.56
-  },
-  {
-    "date": "2026-12-03",
-    "source": "GeekNews",
-    "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
-    "url": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, 메일 입력 없이 콘솔 화면 여덟 개를 바로 눌러 볼…",
-    "tags": [],
-    "score": 0.71
-  },
-  {
-    "date": "2026-12-03",
-    "source": "GeekNews",
-    "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
-    "url": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함Gemini 4 Neon으로 카카포 보호 포스터를 만든 사례에서는 여러 차례…",
-    "tags": [],
-    "score": 0.61
-  },
-  {
-    "date": "2026-12-03",
-    "source": "PyTorch KR",
-    "title": "Granite Docling V2: 페이지 한 장을 표, 수식, 읽기 순서까지 한 번에 구조화하는 문서 변환 모델 (500M / 2B)",
-    "url": "https://discuss.pytorch.kr/t/granite-docling-v2-500m-2b/12703",
-    "summary": "핵심 요약 IBM Docling 팀이 Granite Docling V2 발표 글에서 페이지 이미지를 구조화 마크업인 DocLang으로 한 번에 바꾸는 문서 변환 모델 2종(2B, 500M)을 Apache 2.0으로 공개했습니다. 2B 모델 카드…",
-    "tags": [
-      "opensource",
-      "hugging-face",
-      "ocr",
-      "vlm"
-    ],
-    "score": 0.54
   }
 ]
