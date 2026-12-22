@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-22",
+    "source": "GeekNews",
+    "title": "코딩 에이전트 로그를 올려 오픈소스 LLM 연구를 가속하세요",
+    "url": "https://news.hada.io/topic?id=39462&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "commontraces는 Claude Code, Codex 등 코딩 에이전트의 실제 사용 기록을 이용자에게 기부받아 공개하는 프로젝트임폐쇄형 AI 연구소와 달리 실제 세션 데이터가 거의 없는 오픈소스 커뮤니티와 오픈웨이트 연구소에 학습 데이터를…",
+    "tags": [],
+    "score": 0.84
+  },
+  {
+    "date": "2026-12-22",
+    "source": "GeekNews",
+    "title": "구독을 취소하지 말고 코딩 에이전트 실행 기록을 오픈소스로 공개하자",
+    "url": "https://news.hada.io/topic?id=39460&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "선도 AI 연구소의 우위를 줄이는 데는 Anthropic 구독을 취소하는 것보다 코딩 에이전트 실행 기록(trace)을 공개하는 편이 훨씬 효과적일 수 있음실행 기록을 공유하면 오픈 모델 연구소가 선도 연구소와의 실제 사용 데이터 격차를 좁히는 데…",
+    "tags": [],
+    "score": 0.79
+  },
+  {
+    "date": "2026-12-22",
+    "source": "PyTorch KR",
+    "title": "GPT-6.3 Astra 전환 가이드: 프롬프트는 덜어내고, 평가는 OpenAI Evals 대신 Promptfoo 권장",
+    "url": "https://discuss.pytorch.kr/t/gpt-6-3-astra-openai-evals-promptfoo/12923",
+    "summary": "핵심 요약 OpenAI의 GPT-6.3 사용 가이드에 따르면 GPT-6.2 Astra에서 옮길 때는 모델 이름을 바꾸고 나머지 API 설정, 도구, 추론 강도는 대부분 그대로 둘 수 있습니다. 예외는 GPT-6.3 Astra가 지원하지 않는 Pro…",
+    "tags": [
+      "llm",
+      "openai",
+      "prompt-engineering",
+      "guide"
+    ],
+    "score": 0.63
+  },
+  {
     "date": "2026-12-21",
     "source": "GeekNews",
     "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
@@ -641,37 +673,5 @@
       "vlm"
     ],
     "score": 0.54
-  },
-  {
-    "date": "2026-12-01",
-    "source": "GeekNews",
-    "title": "에이전트 하네스 비쥬얼 가이드",
-    "url": "https://news.hada.io/topic?id=38162&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "에이전트 하네스는 모델이 요청한 도구를 실행하고, 그 결과를 모델에 돌려주며, 작업 기록을 저장하는 실행 환경임. 같은 모델도 하네스에 따라 쓸 수 있는 도구와 작업을 이어가는 방식이 달라짐TinyAgent와 Pi는 공통 기반인 추론/행동/관찰 반복…",
-    "tags": [],
-    "score": 0.62
-  },
-  {
-    "date": "2026-12-01",
-    "source": "GeekNews",
-    "title": "논문 작성은 더 이상 능력의 신호가 아니다",
-    "url": "https://news.hada.io/topic?id=38183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "AI 에이전트로 그럴듯한 논문을 작성하기 쉬워지면서, 논문 작성 자체는 더 이상 높은 능력을 보여주는 신호가 되지 못함Daniel Lemire는 어려운 문제를 연구할 때 그래프, 표, 논의를 갖춘 PDF 논문을 AI 에이전트에 작성시키며, 이틀에 한…",
-    "tags": [],
-    "score": 0.6
-  },
-  {
-    "date": "2026-12-01",
-    "source": "PyTorch KR",
-    "title": "PrismML, FP16 에이전트 코딩 점수의 90%까지 끌어올린 5.93GB 규모의 삼진 모델 Ternary Bonsai 2.5 27B 공개",
-    "url": "https://discuss.pytorch.kr/t/prismml-fp16-90-5-93gb-ternary-bonsai-2-5-27b/12653",
-    "summary": "핵심 요약 PrismML이 Ternary Bonsai 2.5 27B 발표 글에서 에이전트 작업에 맞춰 다시 다듬은 27B 모델을 Apache 2.0으로 공개했습니다. 5.93GB 삼진(ternary) 가중치 형식은 Bonsai 2 27B와 같습니다.…",
-    "tags": [
-      "llm",
-      "agent",
-      "on-device",
-      "quantization"
-    ],
-    "score": 0.52
   }
 ]
