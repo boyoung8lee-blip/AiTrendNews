@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-24",
+    "source": "GeekNews",
+    "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+    "url": "https://news.hada.io/topic?id=39581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄 중 70.3% 를 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 분류새 컴파일러 아키텍처는 전체의 약 5.8%인 77만 3천 줄로, 이…",
+    "tags": [],
+    "score": 0.8
+  },
+  {
+    "date": "2026-12-24",
+    "source": "PyTorch KR",
+    "title": "How Agents Work – 오픈소스 AI 에이전트 34개의 설계 사례를 정리한 가이드와 스킬",
+    "url": "https://discuss.pytorch.kr/t/how-agents-work-ai-34/12933",
+    "summary": "안녕하세요. AI 에이전트를 공부하고 있는 컴퓨터공학 전공 학생입니다. 에이전트를 개발하면서 컨텍스트가 가득 찼을 때 요약 요청마저 실패하면 어떻게 복구하는지, 스트림이 중간에 끊겼을 때 어디서부터 재시도해야 하는지 궁금했습니다. 실제 프로젝트에서는…",
+    "tags": [
+      "opensource",
+      "ai-agent"
+    ],
+    "score": 0.75
+  },
+  {
+    "date": "2026-12-24",
+    "source": "PyTorch KR",
+    "title": "PaperDraw: 여러 AI 에이전트가 그린 논문 그림 시안 중 저자가 고른 것을 다듬어 LaTeX 원고에 넣는 도구",
+    "url": "https://discuss.pytorch.kr/t/paperdraw-ai-latex/12902",
+    "summary": "핵심 요약 PaperDraw는 Claude Code나 Codex 같은 코딩 에이전트가 LaTeX 논문의 Figure 1, 실험 그림, 실험 표, 부록의 그림과 표를 만들도록 짜 놓은 작업 틀입니다. Figure 1은 아티스트 역할의 모델 호출 4개가…",
+    "tags": [
+      "claude-code",
+      "multi-agent",
+      "codex",
+      "research-tools"
+    ],
+    "score": 0.68
+  },
+  {
     "date": "2026-12-23",
     "source": "PyTorch KR",
     "title": "Opensky: Skydive처럼 음성으로 Mac, Windows, Linux 데스크톱을 조작하는 오픈소스 AI 에이전트",
@@ -646,37 +681,5 @@
     "summary": "Mistral이 차량의 정면충돌 변형을 수초 내 예측하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며,…",
     "tags": [],
     "score": 0.59
-  },
-  {
-    "date": "2026-12-04",
-    "source": "PyTorch KR",
-    "title": "Motifcode: 국산 오픈 웨이트 모델 Motif-3의 도구 호출 특성에 맞춰 만든 터미널 코딩 에이전트",
-    "url": "https://discuss.pytorch.kr/t/motifcode-motif-3/12715",
-    "summary": "핵심 요약 Motifcode는 모티프테크놀로지스의 오픈 웨이트 모델 Motif-3 하나만을 대상으로 도구 호출 복구, 프롬프트 배치, 실패 처리를 설계한 터미널 코딩 에이전트입니다. 개발자가 같은 Motif-3를 세 가지 하네스에 연결해 Aider…",
-    "tags": [
-      "coding-agent",
-      "benchmark",
-      "agent-harness",
-      "cli"
-    ],
-    "score": 0.73
-  },
-  {
-    "date": "2026-12-04",
-    "source": "GeekNews",
-    "title": "에이전트 하네스에도 eBPF가 필요하다",
-    "url": "https://news.hada.io/topic?id=38308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "ext는 에이전트가 하네스 코드를 직접 수정하는 대신, 제한된 인터페이스로 실행 정책을 작성하고 검증을 통과한 정책만 적용하는 실험적 시스템임eBPF식 보호 모델을 채택해 토큰 집계와 비용 제한 같은 핵심 메커니즘은 하네스가 소유하고, 에이전트는…",
-    "tags": [],
-    "score": 0.62
-  },
-  {
-    "date": "2026-12-04",
-    "source": "GeekNews",
-    "title": "Show GN: session-hub - OpenCode·Codex·Claude Code 세션을 한곳에서 찾아 이어서 실행",
-    "url": "https://news.hada.io/topic?id=38303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "OpenCode, Codex, Claude Code의 세션을 한 터미널 목록에서 찾아 이어서 실행할 수 있는 도구를 만들었습니다. 제목이나 프로젝트명으로 검색하고 마지막 질문을 미리 본 뒤 Enter를 누르면, 그 세션이 원래 작업하던 디렉터리에서…",
-    "tags": [],
-    "score": 0.56
   }
 ]
