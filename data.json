@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-25",
+    "source": "GeekNews",
+    "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+    "url": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "작업마다 설치할 패키지와 실행할 도구가 달라지는 에이전트에는 Firecracker가, 도구 구성이 고정돼 있고 gVisor에서 테스트를 통과했다면 gVisor가 적합함Firecracker는 독립된 Linux 커널에서 Docker Compose를…",
+    "tags": [],
+    "score": 0.75
+  },
+  {
+    "date": "2026-12-25",
+    "source": "PyTorch KR",
+    "title": "Meta, 32GB 메모리에서 1M 컨텍스트를 쓰는 30B 로컬 에이전트 모델 Muse Glimmer 1.5 공개 (단, 이미지 입력은 일부 엔진에 패치 필요)",
+    "url": "https://discuss.pytorch.kr/t/meta-32gb-1m-30b-muse-glimmer-1-5/12912",
+    "summary": "핵심 요약 Meta가 2026년 12월 18일 Muse Glimmer 1.5 발표 글과 함께 30B 규모의 밀집(dense) 멀티모달 모델 가중치를 Apache 2.0으로 공개했습니다. 텍스트 디코더 구조는 1.0과 같고, 영상 입력과…",
+    "tags": [
+      "llm",
+      "agent",
+      "meta",
+      "local-llm"
+    ],
+    "score": 0.72
+  },
+  {
+    "date": "2026-12-25",
+    "source": "PyTorch KR",
+    "title": "에이전틱 코딩이 수동 코딩보다 더 피로한 이유: 인지 연구로 설명한 Google 엔지니어의 가설과 작업 습관에 대한 가설 제안",
+    "url": "https://discuss.pytorch.kr/t/google/12926",
+    "summary": "핵심 요약 Why Agentic Coding Feels More Draining Than Manual Coding은 Google Search의 소프트웨어 엔지니어 Bryan Bonnet이 쓴 3쪽 분량의 논문입니다(문서 날짜는 2026년 12월…",
+    "tags": [
+      "paper",
+      "coding-agent",
+      "code-review",
+      "agentic-coding"
+    ],
+    "score": 0.71
+  },
+  {
     "date": "2026-12-24",
     "source": "GeekNews",
     "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
@@ -649,37 +686,5 @@
       "minimax"
     ],
     "score": 0.6
-  },
-  {
-    "date": "2026-12-05",
-    "source": "PyTorch KR",
-    "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
-    "url": "https://discuss.pytorch.kr/t/autofa-nvidia-feat-failure-taxonomy/12699",
-    "summary": "핵심 요약 NVIDIA가 AutoFA 소개 블로그에서 평가 실행(Evaluation Run)의 실패 기록을 읽고 실패 원인을 설명하는 오픈소스 도구 AutoFA를 공개했습니다. 현재 버전은 0.1.0이며 연구 미리보기(Research Preview)…",
-    "tags": [
-      "agent",
-      "opensource",
-      "benchmark",
-      "nvidia"
-    ],
-    "score": 0.63
-  },
-  {
-    "date": "2026-12-05",
-    "source": "GeekNews",
-    "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
-    "url": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "CleanYourTV는 Android TV와 Google TV의 광고 서비스와 불필요한 기본 앱을 비활성화하고, 가벼운 홈 화면 런처로 교체하는 오픈소스 프로젝트임Claude Code 등 셸 접근이 가능한 코딩 어시스턴트에 프롬프트를 전달하면,…",
-    "tags": [],
-    "score": 0.59
-  },
-  {
-    "date": "2026-12-05",
-    "source": "GeekNews",
-    "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
-    "url": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Mistral이 차량의 정면충돌 변형을 수초 내 예측하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며,…",
-    "tags": [],
-    "score": 0.59
   }
 ]
