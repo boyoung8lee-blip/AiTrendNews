@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-26",
+    "source": "GeekNews",
+    "title": "Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI",
+    "url": "https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Loyal AI가 매개변수 300억 개를 6.9GB에 담은 개인용 AI 비서 모델 Puli 1.5를 공개함Muse Glimmer 1.5 30B를 기반으로 거의 모든 가중치를 세 가지 값 중 하나로 저장하면서 131K 토큰의 컨텍스트를 유지함모델…",
+    "tags": [],
+    "score": 0.78
+  },
+  {
+    "date": "2026-12-26",
+    "source": "PyTorch KR",
+    "title": "CodeQL: GitHub가 공개한, 코드를 데이터베이스로 바꿔 보안 취약점을 찾는 쿼리 모음",
+    "url": "https://discuss.pytorch.kr/t/codeql-github/12980",
+    "summary": "핵심 요약 CodeQL은 소스 코드를 데이터베이스로 바꾼 뒤, 취약점의 조건을 적은 쿼리로 검색하는 GitHub의 코드 분석 도구입니다. 외부 입력이 위험한 함수에 도달하기까지의 경로를 함께 보여줍니다. 공개된 것은 쿼리와 라이브러리이고, 분석…",
+    "tags": [
+      "security",
+      "github",
+      "static-analysis",
+      "vulnerability"
+    ],
+    "score": 0.62
+  },
+  {
+    "date": "2026-12-26",
+    "source": "PyTorch KR",
+    "title": "맥북에서도 돌아가는 4B 디퓨전 LLM, 학습부터 서빙까지 (trida-stack)",
+    "url": "https://discuss.pytorch.kr/t/4b-llm-trida-stack/12953",
+    "summary": "안녕하세요 멤버 여러분, 트릴리온랩스입니다. Qwen 기반 AR 모델을 디퓨전 LLM으로 바꿔 학습하고 서빙하는 trida-stack을 오픈소스로 공개했습니다. Repository trillion-labs/trida-stack GitHub -…",
+    "tags": [
+      "llm",
+      "파이토치",
+      "opensource",
+      "ai-agent"
+    ],
+    "score": 0.6
+  },
+  {
     "date": "2026-12-25",
     "source": "GeekNews",
     "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
@@ -654,37 +691,5 @@
       "sglang"
     ],
     "score": 0.59
-  },
-  {
-    "date": "2026-12-06",
-    "source": "GeekNews",
-    "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
-    "url": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Mistral Vibe는 기존 Le Chat 기반 업무용 AI 비서와 코딩 에이전트를 하나로 통합한 제품으로, 팀의 지식과 도구를 활용하는 장시간 작업을 지원함코드베이스 전반의 코드 작성, 테스트, 배포를 지원하며, 비동기 에이전트에 작업을 맡겨…",
-    "tags": [],
-    "score": 0.86
-  },
-  {
-    "date": "2026-12-06",
-    "source": "GeekNews",
-    "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
-    "url": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Freehand는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서…",
-    "tags": [],
-    "score": 0.66
-  },
-  {
-    "date": "2026-12-06",
-    "source": "PyTorch KR",
-    "title": "MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)",
-    "url": "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
-    "summary": "핵심 요약 MiniMax가 총 파라미터 2.74T, 토큰당 활성 파라미터 66B, 컨텍스트 1M 토큰의 네이티브 멀티모달 MoE 모델 MiniMax-M4를 공개했습니다. 지금은 MiniMax가 직접 서빙하는 MiniMax API(OpenRouter…",
-    "tags": [
-      "llm",
-      "agent",
-      "moe",
-      "minimax"
-    ],
-    "score": 0.6
   }
 ]
