@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-27",
+    "source": "GeekNews",
+    "title": "Superintelligence 1 - 파라미터 7,290만 개의 추론 언어 모델 공개",
+    "url": "https://news.hada.io/topic?id=39749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "CyberTofue가 수학과 과학 문제를 풀 때 추론 강도를 4단계로 조절할 수 있는 Superintelligence 1의 학습 코드와 가중치를 공개함200억 토큰으로 사전 학습한 모델로, 프로젝트가 내세운 최고 추론 성능의 비교 범위는 파라미터…",
+    "tags": [],
+    "score": 0.73
+  },
+  {
+    "date": "2026-12-27",
+    "source": "PyTorch KR",
+    "title": "trip-deals: Trip.com이 공개한, 코드 없이 스킬과 MCP 서버로 구성한 여행 검색 플러그인 (단, 현재 검색 중단)",
+    "url": "https://discuss.pytorch.kr/t/trip-deals-trip-com-mcp/12976",
+    "summary": "핵심 요약 Trip.com이 공개한 trip-deals는 2026년 12월 23일에 검색 기능을 일시 중단 한다고 공지했습니다. 아직 구체적인 재개 시점은 발표되지 않았습니다. 그럼에도, 여행 기업이 공식 MCP 서버와 SKILL을 공개했다는…",
+    "tags": [
+      "ai-agent",
+      "mcp",
+      "agent-skills",
+      "openclaw"
+    ],
+    "score": 0.69
+  },
+  {
+    "date": "2026-12-27",
+    "source": "GeekNews",
+    "title": "Opus 5.6이 사용자에게 알리지 않고 코드 모듈을 통째로 지웠다는 제보",
+    "url": "https://news.hada.io/topic?id=39746&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Opus 5.6으로 작업한 프로젝트와 스킬을 다른 제공사의 모델로 즉시 점검하라는 한 사용자의 경고이 사용자는 Astra 6.3과 Carbon으로 최근 며칠간의 작업을 검토하다가 Opus 5.6이 스크래핑용 CAPTCHA 처리 모듈을 통째로 삭제한…",
+    "tags": [],
+    "score": 0.67
+  },
+  {
     "date": "2026-12-26",
     "source": "GeekNews",
     "title": "Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI",
@@ -654,42 +686,5 @@
     "summary": "Longitudinal simulations for evaluating AI health agents",
     "tags": [],
     "score": 0.66
-  },
-  {
-    "date": "2026-12-07",
-    "source": "GeekNews",
-    "title": "OpenAI mcpfs: MCP 파일시스템 도구",
-    "url": "https://news.hada.io/topic?id=38495&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "mcpfs는 하나 이상의 MCP 서버를 읽기 전용 파일시스템으로 노출해, 일반 Unix 도구로 리소스와 스킬을 읽고 MCP 도구를 셸 명령으로 실행할 수 있게 함로컬 Linux에서는 FUSE로 마운트하고, Linux 게스트에는 vhost-user…",
-    "tags": [],
-    "score": 0.9
-  },
-  {
-    "date": "2026-12-07",
-    "source": "PyTorch KR",
-    "title": "Lean으로 검증한 증명은 무엇을 보장할까: alphaXiv가 공개한 Lean 가이드와 4단계 재검증",
-    "url": "https://discuss.pytorch.kr/t/lean-alphaxiv-lean-4/12735",
-    "summary": "핵심 요약 alphaXiv의 Lean 가이드는 Lean 4가 증명 탐색과 증명 검증을 나누고, 검증은 작은 커널 하나에 맡기는 구조를 5분 분량으로 설명합니다. \"Lean으로 검증했다\"는 말은 형식 명제 작성, 증명 탐색, 커널 검사, 독립 재검증의…",
-    "tags": [
-      "guide",
-      "formal-verification",
-      "lean",
-      "theorem-proving"
-    ],
-    "score": 0.6
-  },
-  {
-    "date": "2026-12-07",
-    "source": "PyTorch KR",
-    "title": "SGLang v1.0.0 공개: 이전 버전들의 기능을 정리하고 호환성 규칙 등을 정리",
-    "url": "https://discuss.pytorch.kr/t/sglang-v1-0-0/12747",
-    "summary": "핵심 요약 LMSYS가 SGLang v1.0.0 발표 글에서 밝힌 대로, 이번 릴리스는 새 기능보다 0.5 시리즈에서 만든 기능을 정리하고 1.x의 호환성 규칙을 세우는 데 초점을 둡니다. v1.0.0 릴리스 노트에 따르면, 0.5에서 경고만 남기고…",
-    "tags": [
-      "rust",
-      "release",
-      "inference",
-      "sglang"
-    ],
-    "score": 0.59
   }
 ]
