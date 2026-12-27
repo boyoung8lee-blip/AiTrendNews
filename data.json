@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-28",
+    "source": "GeekNews",
+    "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
+    "url": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "인텔이 출시를 앞둔 GPU D270에서 vLLM과 SGLang으로 최신 AI 모델을 구동하고 초기 추론 성능을 공개함Xe3P 아키텍처 기반으로 최대 480GB의 LPDDR5X 메모리를 지원하며, 전력 한도는 350W로 설계됨인텔 자체 시험에서…",
+    "tags": [],
+    "score": 0.72
+  },
+  {
+    "date": "2026-12-28",
+    "source": "PyTorch KR",
+    "title": "ilogs: Voyage AI가 공개한, 소형 LLM으로 에이전트 로그를 12.7배 압축하는 무손실 압축 도구 (단, GPU 권장)",
+    "url": "https://discuss.pytorch.kr/t/ilogs-voyage-ai-llm-12-7-gpu/12921",
+    "summary": "핵심 요약 Voyage AI 팀이 블로그 글과 함께 소형 언어 모델로 텍스트를 무손실 압축하는 Python 패키지 ilogs를 Apache-2.0 라이선스로 공개했습니다. 2026년 12월 23일에 나온 0.2.0에는 피싱, 개인정보 등 9개 범주의…",
+    "tags": [
+      "llm",
+      "agent",
+      "opensource",
+      "inference"
+    ],
+    "score": 0.69
+  },
+  {
+    "date": "2026-12-28",
+    "source": "GeekNews",
+    "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+    "url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "ytimesy의 파일 편집 실험에서 GPT와 Claude는 Bash만으로 120회 모두 통과했고, read, write, edit를 추가로 제공해도 결과는 같았음Bash만 쓴 쪽이 10개 과제 모두에서 입력 토큰을 덜 썼고, 절감 폭은 20~38%네…",
+    "tags": [],
+    "score": 0.6
+  },
+  {
     "date": "2026-12-27",
     "source": "GeekNews",
     "title": "Superintelligence 1 - 파라미터 7,290만 개의 추론 언어 모델 공개",
@@ -654,37 +686,5 @@
       "agent-skills"
     ],
     "score": 0.68
-  },
-  {
-    "date": "2026-12-08",
-    "source": "GeekNews",
-    "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
-    "url": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "안녕하세요, 콕탈의 옥창훈입니다.AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다.ZUZ는 AI가 사람을 평가하고, 잘 맞는 상대를 판단해 연결합니다.시간 되실 때 한번…",
-    "tags": [],
-    "score": 0.75
-  },
-  {
-    "date": "2026-12-08",
-    "source": "PyTorch KR",
-    "title": "Scenario Agent Skills: 에이전트가 게임 에셋을 만들고 Blender, Unity도 다루게 하는 스킬 185개",
-    "url": "https://discuss.pytorch.kr/t/scenario-agent-skills-blender-unity-185/12732",
-    "summary": "핵심 요약 Scenario Agent Skills는 에이전트 스킬 185개를 담은 저장소입니다. Scenario MCP로 이미지, 영상, 3D, 오디오를 만드는 생성 스킬 86개와, Blender, Unity 등 로컬 앱 8종을 직접 다루는 전문가…",
-    "tags": [
-      "claude-code",
-      "mcp",
-      "agent-skills",
-      "generative-ai"
-    ],
-    "score": 0.66
-  },
-  {
-    "date": "2026-12-08",
-    "source": "GeekNews",
-    "title": "Longitudinal simulations for evaluating AI health agents",
-    "url": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Longitudinal simulations for evaluating AI health agents",
-    "tags": [],
-    "score": 0.66
   }
 ]
