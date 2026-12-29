@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-29",
+    "source": "GeekNews",
+    "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
+    "url": "https://news.hada.io/topic?id=39898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "FastAPI를 mcp 옵션과 함께 설치하면 app.mcp()로 FastMCP 기반 MCP 서버를 만들 수 있음파이썬 함수에 @mcp.tool을 붙이면 AI 애플리케이션이 도구를 발견하고 호출할 수 있음의존성이 없는 함수에 데코레이터 두 개를 붙여…",
+    "tags": [],
+    "score": 0.77
+  },
+  {
+    "date": "2026-12-29",
+    "source": "PyTorch KR",
+    "title": "Claude Opus 5.6 및 Sonnet 5.6 프롬프팅 가이드: 기존 프롬프트를 유지하고 증상별로 지시를 추가하는 방법",
+    "url": "https://discuss.pytorch.kr/t/claude-opus-5-6-sonnet-5-6/12978",
+    "summary": "핵심 요약 Anthropic은 Claude Opus 5.6 프롬프팅 가이드에서 Opus 5.5용 프롬프트를 그대로 두고, 가이드에 나온 증상이 실제로 보일 때만 해당 지시를 추가하라고 권합니다. Opus 5.6에는 조사 범위, 잦은 확인 요청, 느린…",
+    "tags": [
+      "llm",
+      "agent",
+      "anthropic",
+      "claude"
+    ],
+    "score": 0.69
+  },
+  {
+    "date": "2026-12-29",
+    "source": "PyTorch KR",
+    "title": "awesome-free-ai: 무료 LLM API, GPU, 코딩 에이전트의 조건과 한도를 근거 링크와 함께 정리한 목록",
+    "url": "https://discuss.pytorch.kr/t/awesome-free-ai-llm-api-gpu/12910",
+    "summary": "핵심 요약 awesome-free-ai는 무료로 쓸 수 있는 인공지능(AI) 서비스 142개 항목을 7개 분류로 모은 목록입니다. 항목마다 무료 제공 내용, 한도, 결제 카드 등록 필요 여부, 제공자 공식 페이지 링크가 적혀 있습니다. 무료의 성격을…",
+    "tags": [
+      "coding-agent",
+      "local-llm",
+      "awesome-list",
+      "free-tier"
+    ],
+    "score": 0.67
+  },
+  {
     "date": "2026-12-28",
     "source": "GeekNews",
     "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
@@ -654,37 +691,5 @@
       "self-hosted"
     ],
     "score": 0.61
-  },
-  {
-    "date": "2026-12-09",
-    "source": "GeekNews",
-    "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
-    "url": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 Windows용 .NET 소프트웨어에서…",
-    "tags": [],
-    "score": 0.78
-  },
-  {
-    "date": "2026-12-09",
-    "source": "GeekNews",
-    "title": "KpqC 구현, \"어느 판\"인지부터 확인해야 합니다",
-    "url": "https://news.hada.io/topic?id=38641&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "KpqC 최종 배포(2026년 1월) 뒤에 네 알고리즘 가운데 세 개의 참조 구현 KAT가 바뀌었습니다. 같은 이름의 'SMAUG-T 구현'이나 'AIMer 구현'이라도 판에 따라 키, 암호문, 서명 가운데 일부가 다르게 나옵니다. 라이브러리를…",
-    "tags": [],
-    "score": 0.74
-  },
-  {
-    "date": "2026-12-09",
-    "source": "PyTorch KR",
-    "title": "migrate-to-rust: Google이 공개한 레거시 C++, Python 코드를 unsafe 없는 Rust로 옮기는 에이전트 스킬",
-    "url": "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731",
-    "summary": "핵심 요약 migrate-to-rust는 Google이 공식 Agent Skills 저장소에 v1.0.0으로 추가한 스킬입니다. 코딩 에이전트가 C, C++, Fortran, Java, Python, 셸 코드를…",
-    "tags": [
-      "coding-agent",
-      "google",
-      "rust",
-      "agent-skills"
-    ],
-    "score": 0.68
   }
 ]
