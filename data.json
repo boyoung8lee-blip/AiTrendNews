@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-30",
+    "source": "PyTorch KR",
+    "title": "PyTorch 개발자 셜록 황 인터뷰: AI 에이전트가 밤새 만든 코드를 검증하는 방법과 사람의 역할 [영문 인터뷰 / 한국어 자막 / 23분]",
+    "url": "https://discuss.pytorch.kr/t/pytorch-ai-23/13049",
+    "summary": "핵심 요약 지난 11월 21일 진행되었던 PyTorch Day Korea 2026 행사에서 키노트 연사였던 Meta의 셜록 황(Sherlock Huang)님의 인터뷰 영상이 공개되었습니다. 셜록 황님은 LLM을 위한 PyTorch 분산 학습…",
+    "tags": [
+      "coding-agent",
+      "pytorch",
+      "youtube",
+      "interview"
+    ],
+    "score": 0.83
+  },
+  {
+    "date": "2026-12-30",
+    "source": "GeekNews",
+    "title": "2.6 GB Marlin-4B, 6개 평가 평균에서 Gemma 3 12B를 앞서",
+    "url": "https://news.hada.io/topic?id=39958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Simeron Technologies가 Qwen3.5-4B를 기반으로 수학 문제 풀이와 코드 생성에 쓸 수 있는 4비트 양자화 모델 Marlin-4B(2.6 GB) 가중치를 공개자체 벤치마크 6개 평균은 66.0%로 Gemma 3 12B의…",
+    "tags": [],
+    "score": 0.77
+  },
+  {
+    "date": "2026-12-30",
+    "source": "PyTorch KR",
+    "title": "[무료 교재] 수학 기초부터 LLM·RAG까지 — 5권 163절 머신러닝 로드맵과 실습 코드 공개",
+    "url": "https://discuss.pytorch.kr/t/llm-rag-5-163/13001",
+    "summary": "안녕하세요. 수학을 놓았던 비전공자로 시작해 정리한 무료 교재 「Zero to 머신러닝 딥러닝 Master」를 공개합니다. 위키독스에 연재 중이고, 브라우저에서 보는 버전은 mldict.net에 있습니다. 교재: 5권 163절 — 수포자 훑어보기 →…",
+    "tags": [
+      "pytorch",
+      "tutorial",
+      "machine-learning",
+      "deep-learning"
+    ],
+    "score": 0.74
+  },
+  {
     "date": "2026-12-29",
     "source": "GeekNews",
     "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
@@ -659,37 +696,5 @@
       "sparse-attention"
     ],
     "score": 0.66
-  },
-  {
-    "date": "2026-12-10",
-    "source": "GeekNews",
-    "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
-    "url": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하려 함기본 규제 대상은 누적 학습 연산량이 10^26회 이상인 모델을 학습했거나…",
-    "tags": [],
-    "score": 0.88
-  },
-  {
-    "date": "2026-12-10",
-    "source": "GeekNews",
-    "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
-    "url": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "직접 만들어 쓰고 있는 이슈 트래커입니다. 완전 무료이고, 개인이든 회사든 마음대로 가져다 쓰고 고쳐 쓰셔도 됩니다. 팔지만 마세요. ^^써 보는 방법서버로: 저장소를 받아 docker compose up --build 하면 웹·API·DB·파일…",
-    "tags": [],
-    "score": 0.66
-  },
-  {
-    "date": "2026-12-10",
-    "source": "PyTorch KR",
-    "title": "TaskView: AI 에이전트가 MCP로 작업을 만들고 갱신하는 자체 호스팅 프로젝트 관리 도구",
-    "url": "https://discuss.pytorch.kr/t/taskview-ai-mcp/12730",
-    "summary": "핵심 요약 TaskView는 자체 호스팅 프로젝트 관리 도구입니다. Claude Code와 Cursor 같은 AI 어시스턴트가 작업을 직접 만들고 갱신하도록 MCP 서버와 Claude Code 플러그인을 함께 배포합니다. AI 어시스턴트가 할 수…",
-    "tags": [
-      "claude-code",
-      "ai-agent",
-      "mcp",
-      "self-hosted"
-    ],
-    "score": 0.61
   }
 ]
