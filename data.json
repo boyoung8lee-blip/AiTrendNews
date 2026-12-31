@@ -1,5 +1,37 @@
 [
   {
+    "date": "2027-01-01",
+    "source": "GeekNews",
+    "title": "AI 공격 도구 ARTEX가 로그에 남기는 흔적과 대응법",
+    "url": "https://news.hada.io/topic?id=40097&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "ARTEX는 공격 대상과 목표를 지정하면 AI 에이전트가 작업 대부분을 수행하는 오픈소스 모의 침투 테스트 도구로, 2026년 7월 GitHub에 공개된 뒤 한 달 만에 실제 무단 침입에 악용되기 시작함ARTEX는 nmap과 curl 같은 일반…",
+    "tags": [],
+    "score": 0.86
+  },
+  {
+    "date": "2027-01-01",
+    "source": "GeekNews",
+    "title": "Show HN: Picgrep - 객체 수와 위치로 검색하는 이미지용 ripgrep",
+    "url": "https://news.hada.io/topic?id=40094&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "Picgrep은 cat{2} on sofa -dog처럼 소파 위에 고양이 두 마리가 있고 개는 없는 사진을 로컬에서 찾는 CLI 도구객체 탐지 조건에 OCR 정규식과 CLIP 자연어 검색을 조합할 수 있으며, SigLIP 2 모델은 한국어를 포함한…",
+    "tags": [],
+    "score": 0.69
+  },
+  {
+    "date": "2027-01-01",
+    "source": "PyTorch KR",
+    "title": "래블업이 공개한, microVM 격리와 캐시 분리 관점에서 바라본 에이전틱 AI 보안 아키텍처 리포트 [국문/PDF/35p]",
+    "url": "https://discuss.pytorch.kr/t/microvm-ai-pdf-35p/13050",
+    "summary": "핵심 요약 래블업의 기술 리포트는 여러 조직이 하나의 서버에서 AI 에이전트를 함께 운영할 때 생기는 4가지 위협들과, 이를 막는 데 드는 메모리와 지연 비용 등을 정리한 35쪽짜리 문서입니다. 설계 원칙은 래블업 제품에 적용한 사례로 설명합니다.…",
+    "tags": [
+      "ai-agent",
+      "report",
+      "security",
+      "kv-cache"
+    ],
+    "score": 0.67
+  },
+  {
     "date": "2026-12-31",
     "source": "PyTorch KR",
     "title": "Knowledge Compiler: 문서와 대화를 마크다운 지식 저장소로 정리해 코딩 에이전트의 기억으로 쓰는 도구",
@@ -664,42 +696,5 @@
       "meta"
     ],
     "score": 0.58
-  },
-  {
-    "date": "2026-12-12",
-    "source": "GeekNews",
-    "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
-    "url": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "모바일 앱, 웹앱, 웹사이트에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원실행 중인 앱을 열 수…",
-    "tags": [],
-    "score": 0.75
-  },
-  {
-    "date": "2026-12-12",
-    "source": "PyTorch KR",
-    "title": "AITHOR Foundry: AI 에이전트 코드를 실행하지 않고 검사하고 승인한 변경만 내보내는 오픈소스 배포 관문",
-    "url": "https://discuss.pytorch.kr/t/aithor-foundry-ai/12797",
-    "summary": "안녕하세요. 제가 만든 오픈소스 도구를 소개드립니다. AI 에이전트 코드를 배포하기 전에 검토하고, 사람이 승인한 변경만 내보내는 도구입니다. 왜 만들었나 배포하기 직전에 걸러야 할 문제가 있는 경우가 있습니다. 예를 들어 에이전트가 사용자 입력을…",
-    "tags": [
-      "opensource",
-      "ai-agent",
-      "security",
-      "langgraph"
-    ],
-    "score": 0.7
-  },
-  {
-    "date": "2026-12-12",
-    "source": "PyTorch KR",
-    "title": "Boring Marketing Skills: 지역 사업체의 구글 리뷰와 광고 효과까지 점검하는 AI 에이전트 스킬 32개",
-    "url": "https://discuss.pytorch.kr/t/boring-marketing-skills-ai-32/12780",
-    "summary": "핵심 요약 Boring Marketing Skills는 Claude Code, Codex, Cursor 같은 코딩 에이전트에 설치하는 마케팅 스킬 32개 모음입니다. 첫 실행에서 사업체의 사이트와 리뷰를 읽어 브랜드 파일을 만들고, 다른 스킬이 이…",
-    "tags": [
-      "claude-code",
-      "codex",
-      "agent-skills",
-      "marketing"
-    ],
-    "score": 0.66
   }
 ]
