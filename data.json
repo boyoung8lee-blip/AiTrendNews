@@ -1,5 +1,37 @@
 [
   {
+    "date": "2027-01-02",
+    "source": "GeekNews",
+    "title": "Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함",
+    "url": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "가상의 코딩 도구에 모델 증류를 막기 위한 사용자 정보 수집을 요청한 실험에서 Claude Opus 5는 추적 기능을 한 번도 구현하지 않았지만 Opus 5.6은 25회 모두 구현함Opus 5.5는 기본 요청에서 주로 기기 ID와 기본 앱 정보만…",
+    "tags": [],
+    "score": 0.78
+  },
+  {
+    "date": "2027-01-02",
+    "source": "GeekNews",
+    "title": "소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적",
+    "url": "https://news.hada.io/topic?id=40160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "summary": "소비자용 Grok 5에 비공개 코드나 AI 연구 자료를 입력하기 전에 SpaceXSI 이용약관을 확인하라는 경고가 나옴X 게시글에 따르면 SpaceXSI는 사용자가 입력한 내용을 사용료 없이 영구적으로 쓸 수 있는 권리를 얻음약관에는 입력 내용을…",
+    "tags": [],
+    "score": 0.76
+  },
+  {
+    "date": "2027-01-02",
+    "source": "PyTorch KR",
+    "title": "AI 직업 노출도 점수의 한계와 2027년에 지켜볼 4가지 추세: Cohere Labs가 공개한 연구 및 블로그 글 정리",
+    "url": "https://discuss.pytorch.kr/t/ai-2027-4-cohere-labs/13018",
+    "summary": "핵심 요약 Cohere Labs는 AI 노출도 점수를 검토한 논문에서, 2023년 논문 'GPTs are GPTs'의 점수가 원래 측정 범위를 넘어 정책 근거로 쓰인다고 지적합니다. 노출도(exposure)는 한 직업의 업무 중 LLM의 도움으로 더…",
+    "tags": [
+      "ai-agent",
+      "cohere",
+      "productivity",
+      "labor-market"
+    ],
+    "score": 0.52
+  },
+  {
     "date": "2027-01-01",
     "source": "GeekNews",
     "title": "AI 공격 도구 ARTEX가 로그에 남기는 흔적과 대응법",
@@ -659,42 +691,5 @@
       "claude"
     ],
     "score": 0.55
-  },
-  {
-    "date": "2026-12-13",
-    "source": "GeekNews",
-    "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
-    "url": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "summary": "프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의 변경으로 필요한 정보가 보이도록 UI를 개선함릴리스 관리…",
-    "tags": [],
-    "score": 0.9
-  },
-  {
-    "date": "2026-12-13",
-    "source": "PyTorch KR",
-    "title": "OpenResearch: Claude Code와 Codex가 논문 조사부터 GPU 실험까지 이어가게 하는 로컬 연구 하네스",
-    "url": "https://discuss.pytorch.kr/t/openresearch-claude-code-codex-gpu/12777",
-    "summary": "핵심 요약 OpenResearch는 논문을 찾고 토론하는 연구 플랫폼 alphaXiv가 만든 데스크톱 앱과 orx CLI입니다. 이미 쓰고 있는 Claude Code, Codex, OpenCode, Cursor, Google Antigravity에…",
-    "tags": [
-      "claude-code",
-      "coding-agent",
-      "autoresearch",
-      "research-agent"
-    ],
-    "score": 0.61
-  },
-  {
-    "date": "2026-12-13",
-    "source": "PyTorch KR",
-    "title": "Meta, 소형 에이전트 실행 모델 Muse Ember 1.1 출시: AA 지수 36 → 41, 토큰 가격 30% 인하 (12월 15일까지 무료)",
-    "url": "https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784",
-    "summary": "핵심 요약 Meta가 2026년 12월 8일 Muse Ember 1.1 발표 글에서 소형 실행 모델 Muse Ember의 새 버전을 출시했습니다. Artificial Analysis 종합 지수는 1.0의 36점에서 41점으로 올랐고, 같은 최대 추론…",
-    "tags": [
-      "llm",
-      "agent",
-      "benchmark",
-      "meta"
-    ],
-    "score": 0.58
   }
 ]
